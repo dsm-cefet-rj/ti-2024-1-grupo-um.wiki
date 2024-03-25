@@ -1,3 +1,4 @@
 # 1. EAP (Estrutura Analítica do Projeto - WBS)
 
-![CEFIT](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-um/assets/147839981/360c3631-ad40-414c-9d43-1ffc26d7339e)
+
+![CEFIT (1)](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-um/assets/147839981/37961146-f9be-40d4-ab9c-9d7178390135)
