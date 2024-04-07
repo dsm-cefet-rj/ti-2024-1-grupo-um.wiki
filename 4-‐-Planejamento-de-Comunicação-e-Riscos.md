@@ -12,6 +12,33 @@
 
 ## 2.1 Definição de probabilidade e impacto de um Risco
 
+Escala | Probabilidade | Tempo | Custo | Qualidade
+-- | -- | -- | -- | --
+5 (Muito alto) | >70% | >6 semanas | R$ 2500-3200 | Impacto muito significativo sobre a funcionalidade geral
+4 (Alto) | 51-70% | 4-6 semanas | R$ 2000-2499 | Impacto significativo sobre a funcionalidade geral
+3 (Médio) | 31-50% | 3-4 semanas | R$ 1500-1999 | Algum impacto em áreas funcionais essenciais
+2 (Baixo) | 11-30% | 2-3 semanas | R$ 1000-1499 | Impacto secundário sobre a funcionalidade geral
+1 (Muito baixo) | 1-10% | 1 semana | <R$ 999 | Impacto secundário sobre funções secundárias
+0 (Nulo) | <1% | Nenhum | Nenhum | Nenhuma mudança em nenhuma funcionalidade
+
+
 ## 2.2 Análise qualitativa dos riscos
+
+
+Categoria | Descrição | Probabilidade | Severidade | Estratégia para gerenciar os   riscos | Plano de ação
+-- | -- | -- | -- | -- | --
+Técnico | Risco de cancelamento do projeto por evasão   de membros da equipe | 1 | 4 | Aceitar | Não há o que fazer para mitigar,   com o projeto completamente cancelado teríamos apenas que aceitar.
+Gestão | Falha de comunicação entre as   equipes | 3 | 5 | Mitigar | - Agendar reuniões semanais   - Realizar comunicação, via teams
+Técnico | Falta de habilidades técnicas | 2 | 3 | Prevenir | - Assistir as aulas do professor    - Procurar cursos ou vídeos que ensinem a utilizar ferramentas
+Sistema | Falha na tentativa de resolução   de bugs | 4 | 5 | Mitigar | - Realizar testes semanais a cada nova funcionalidade incluída    - Realizar testes internos antes do lançamento de novas versões    - Inclusão de horas extras para correção de bugs
+Gestão | Risco Financeiro | 3 | 4 | Prevenir | - Revisão dos planejamentos anteriores   - Diminuição de custos
+Gestão | Risco de não aprovação do   sistema pelo cliente | 2 | 3 | Aceitar | - Aceitar e extender o prazo de   entrega
+Gestão | Atrasos ou ausências de   entregáveis | 3 | 4 | Mitigar | - Utilizar o orçamento reserva para pagar horas extras aos membros da equipe
+Externo | Imprevistos durante o projeto | 2 | 3 | Aceitar | - Remanejar as funções dos desenvolvedores
+Gestão | Falta de documentação do   processo | 3 | 1 | Prevenir | - Documentar através do docs as atividades feitas - Todas as reuniões deverão ter ata
+
+
+
+ 
 
 ## 2.3 Análise quantitativa dos riscos
