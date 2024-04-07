@@ -27,7 +27,7 @@ Escala | Probabilidade | Tempo | Custo | Qualidade
 
 Categoria | Descrição | Probabilidade | Severidade | Estratégia para gerenciar os   riscos | Plano de ação
 -- | -- | -- | -- | -- | --
-Técnico | Risco de cancelamento do projeto por evasão   de membros da equipe | 1 | 4 | Aceitar | Não há o que fazer para mitigar,   com o projeto completamente cancelado teríamos apenas que aceitar.
+Técnico | Risco de cancelamento do projeto por evasão   de membros da equipe | 1 | 4 | Aceitar | - Não há o que fazer para mitigar,   com o projeto completamente cancelado teríamos apenas que aceitar.
 Gestão | Falha de comunicação entre as   equipes | 3 | 5 | Mitigar | - Agendar reuniões semanais   - Realizar comunicação, via teams
 Técnico | Falta de habilidades técnicas | 2 | 3 | Prevenir | - Assistir as aulas do professor    - Procurar cursos ou vídeos que ensinem a utilizar ferramentas
 Sistema | Falha na tentativa de resolução   de bugs | 4 | 5 | Mitigar | - Realizar testes semanais a cada nova funcionalidade incluída    - Realizar testes internos antes do lançamento de novas versões    - Inclusão de horas extras para correção de bugs
