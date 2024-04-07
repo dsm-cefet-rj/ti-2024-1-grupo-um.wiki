@@ -27,16 +27,15 @@ Escala | Probabilidade | Tempo | Custo | Qualidade
 
 Categoria | Descrição | Probabilidade | Severidade | Estratégia para gerenciar os   riscos | Plano de ação
 -- | -- | -- | -- | -- | --
-Técnico | Risco de cancelamento do projeto por evasão   de membros da equipe | 1 | 4 | Aceitar | - Não há o que fazer para mitigar,   com o projeto completamente cancelado teríamos apenas que aceitar.
-Gestão | Falha de comunicação entre as   equipes | 3 | 5 | Mitigar | - Agendar reuniões semanais   - Realizar comunicação, via teams
-Técnico | Falta de habilidades técnicas | 2 | 3 | Prevenir | - Assistir as aulas do professor    - Procurar cursos ou vídeos que ensinem a utilizar ferramentas
-Sistema | Falha na tentativa de resolução   de bugs | 4 | 5 | Mitigar | - Realizar testes semanais a cada nova funcionalidade incluída    - Realizar testes internos antes do lançamento de novas versões    - Inclusão de horas extras para correção de bugs
-Gestão | Risco Financeiro | 3 | 4 | Prevenir | - Revisão dos planejamentos anteriores   - Diminuição de custos
-Gestão | Risco de não aprovação do   sistema pelo cliente | 2 | 3 | Aceitar | - Aceitar e extender o prazo de   entrega
-Gestão | Atrasos ou ausências de   entregáveis | 3 | 4 | Mitigar | - Utilizar o orçamento reserva para pagar horas extras aos membros da equipe
-Externo | Imprevistos durante o projeto | 2 | 3 | Aceitar | - Remanejar as funções dos desenvolvedores
-Gestão | Falta de documentação do   processo | 3 | 1 | Prevenir | - Documentar através do docs as atividades feitas - Todas as reuniões deverão ter ata
-
+Técnico | Risco de cancelamento do projeto por evasão   de membros da equipe | 1 | 4 | Aceitar | •Não há o que fazer para mitigar, com o projeto completamente cancelado teríamos apenas que aceitar.
+Gestão | Falha de comunicação entre as   equipes | 3 | 5 | Mitigar | •Agendar reuniões semanais •Realizar comunicação, via teams
+Técnico | Falta de habilidades técnicas | 2 | 3 | Prevenir | •Assistir as aulas do professor  •Procurar cursos ou vídeos que ensinem a utilizar ferramentas
+Sistema | Falha na tentativa de resolução   de bugs | 4 | 5 | Mitigar | •Realizar testes semanais a cada nova funcionalidade incluída •Realizar testes internos antes do lançamento de novas versões •Inclusão de horas extras para correção de bugs
+Gestão | Risco Financeiro | 3 | 4 | Prevenir |• Revisão dos planejamentos feitos anteriormente pela gerência •Diminuição de custos
+Gestão | Risco de não aprovação do   sistema pelo cliente | 2 | 3 | Aceitar |•Aceitar e extender o prazo de   entrega
+Gestão | Atrasos ou ausências de   entregáveis | 3 | 4 | Mitigar | •Utilizar o orçamento reserva para pagar horas extras aos membros da equipe
+Externo | Imprevistos durante o projeto | 2 | 3 | Aceitar | •Remanejar as funções dos desenvolvedores
+Gestão | Falta de documentação do   processo | 3 | 1 | Prevenir | •Documentar através da wiki do repositório as atividades feitas •Todas as reuniões deverão ter ata
 
 
  
