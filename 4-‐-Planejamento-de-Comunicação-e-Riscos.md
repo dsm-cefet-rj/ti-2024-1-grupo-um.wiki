@@ -41,3 +41,17 @@ Gestão | Falta de documentação do   processo | 3 | 1 | Prevenir | •Document
  
 
 ## 2.3 Análise quantitativa dos riscos
+
+Número do   risco | Descrição do risco | Probabilidade   (%) | Atraso Médio   (semanas) | Atraso Provável   (horas) | Custo Estimado
+-- | -- | -- | -- | -- | --
+1 | Risco   de cancelamento do projeto por evasão de membros da equipe. | 20% | 1,5 | 2 | R$              200,00
+2 | Falha   de comunicação entre as equipes. | 30% | 2 | 1,5 | R$           1.200,00
+3 | Falta   de habilidades técnicas. | 20% | 2 | 10 | R$              690,00
+4 | Falha   na tentativa de resolução de bugs. | 40% | 1 | 12 | R$           1.500,00
+5 | Risco   Financeiro. | 50% | 3,5 | 50 | R$           6.989,00
+6 | Risco   de não aprovação do sistema pelo cliente. | 75% | 5 | 10 | R$           2.000,00
+7 | Atrasos   ou ausências de entregáveis. | 35% | 2,5 | 2,5 | R$              350,00
+8 | Imprevistos   durante o projeto. | 40% | 1,5 | 3 | R$              550,00
+9 | Falta   de documentação do processo. | 15% | 1 | 3 | R$              420,00
+
+
