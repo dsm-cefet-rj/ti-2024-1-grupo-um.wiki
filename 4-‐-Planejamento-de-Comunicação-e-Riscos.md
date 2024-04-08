@@ -42,6 +42,8 @@ Gestão | Falta de documentação do   processo | 3 | 1 | Prevenir | •Document
 
 ## 2.3 Análise quantitativa dos riscos
 
+Link da planilha: https://docs.google.com/spreadsheets/d/1deGigk8QLyzMvYnNWCzSqZIeG80lwtgY/edit?usp=sharing&ouid=115481166554270127616&rtpof=true&sd=true
+
 Número do   risco | Descrição do risco | Probabilidade   (%) | Atraso Médio   (semanas) | Atraso Provável   (horas) | Custo Estimado
 -- | -- | -- | -- | -- | --
 1 | Risco   de cancelamento do projeto por evasão de membros da equipe. | 20% | 1,5 | 2 | R$200,00
