@@ -9,6 +9,7 @@ Levando em consideração os custos de desenvolvimento do projeto e uma margem d
 
 # Plano de custos
 
+Link da planilha: https://docs.google.com/spreadsheets/d/1yyWRysCRscJo1zB70SBSFl3lr5osKkRV/edit?usp=sharing&ouid=115481166554270127616&rtpof=true&sd=true
 
 O plano de custos está melhor detalhado na tabela abaixo.
 
