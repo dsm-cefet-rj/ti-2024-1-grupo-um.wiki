@@ -24,6 +24,7 @@ Escala | Probabilidade | Tempo | Custo | Qualidade
 
 ## 2.2 Análise qualitativa dos riscos
 
+Link da planinlha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/11978994729_cefet-rj_br/EenCxiIPUmxAgrVtAhasDYoB7-bmQ6prtKwrtifxKgP7BQ?e=I6gmXs
 
 Categoria | Descrição | Probabilidade | Severidade | Estratégia para gerenciar os   riscos | Plano de ação
 -- | -- | -- | -- | -- | --
