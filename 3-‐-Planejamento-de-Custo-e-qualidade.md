@@ -9,108 +9,100 @@ Levando em consideração os custos de desenvolvimento do projeto e uma margem d
 
 # Plano de custos
 
-Link da planilha: https://docs.google.com/spreadsheets/d/1yyWRysCRscJo1zB70SBSFl3lr5osKkRV/edit?usp=sharing&ouid=115481166554270127616&rtpof=true&sd=true
-
-O plano de custos está melhor detalhado na tabela abaixo.
+Link da planilha: https://docs.google.com/spreadsheets/d/1wlmyq-Z23mlVYLlQuunjHRvg3-luS-B_I7vWH9xe4V8/edit?usp=sharing
 
 
+Orçamento Inicial
+R$  25.722,00
 
-Índice | Tarefas | Custo
-|-----|------------ | ----------|
-G1|GERÊNCIA | R$2.500,00
-G1.1|Termo de   Abertura do Projeto | R$250,00
-G1.2|Planejamento   de Escopo | R$450,00
-G1.3|Planejamento   de Custo | R$550,00
-G1.4|Planejamento   de Comunicação| R$450,00
-G1.5|Monitoramento   e controle | R$800,00
-  |  
-G2|PROTOTIPAGEM | R$2.480,00
-G2.1|Business Case | R$340,00
-G2.2|Processo de   negócio | R$640,00
-G2.3|Brainstorming   e discussão | R$250,00
-G2.4|Definição dos   casos de Uso | R$410,00
-G2.5|Matriz perfil   x funcionalidade | R$380,00
-G2.6|Construção de   matriz | R$460,00
-  |  
-E1|FRONT-END | R$9.420,00
-E1.1|Protótipo em  HTML | R$2.700,00
-E1.1.1|Tela Cadastro | R$220,00
-E1.1.2|Tela Login | R$220,00
-E1.1.3|Tela área FIT | R$450,00
-E1.1.4|Tela treinos | R$310,00
-E1.1.5|Tela buscar   personais | R$360,00
-E1.1.6|Tela personal | R$330,00
-E1.1.7|Tela anamnese | R$310,00
-E1.1.8|Tela montar   treino | R$500,00
-  |  
-E1.2|React | R$3.690,00
-E1.2.1|Criação de   Rotas | R$700,00
-E1.2.2|Rota de   Cadastro | R$350,00
-E1.2.3|Rota de Login | R$350,00
-E1.2.4|Rota de Perfil | R$450,00
-E1.2.5|Rota de Busca | R$510,00
-E1.2.6|Rota de   Personal Trainer | R$400,00
-E1.2.7|Rota de   Consultoria | R$120,00
-E1.2.8|Rota de Compra | R$630,00
-E1.2.9|Rota de   Treinos | R$180,00
-  |  
-E1.3|Gerenciamento   de Eventos | R$1.350,00
-E1.3.1|Evento de   cadastro | R$210,00
-E1.3.2|Evento de   Login | R$210,00
-E1.3.3|Evento de   atualização | R$200,00
-E1.3.4|Evento de   Busca | R$150,00
-E1.3.5|Evento de   detalhar informações de personals | R$130,00
-E1.3.6|Evento de   realizar compra | R$140,00
-E1.3.7|Evento de   página inicial | R$200,00
-E1.3.8|Evento de   vizualizar treino | R$110,00
-  |  
-E1.4|Componentização   de páginas | R$1.180,00
-E1.4.1|Página de   Cadastro | R$150,00
-E1.4.2|Página de   Login | R$120,00
-E1.4.3|Página de   Perfil | R$110,00
-E1.4.4|Página de   busca | R$150,00
-E1.4.5|Página de   personal trainer | R$160,00
-E1.4.6|Página de   realizar consulta | R$170,00
-E1.4.7|Página de   treino | R$100,00
-E1.4.8|Página Inicial | R$220,00
-  |  
-E1.5|Gerenciamento   de Estados | R$500,00
-E1.5.1|Estado de   cadastro | R$100,00
-E1.5.2|Estado de   perfil | R$100,00
-E1.5.3|Estado de   busca | R$100,00
-E1.5.4|Estado de   Personal | R$50,00
-E1.5.5|Estado de   compra | R$100,00
-E1.5.6|Estado de   treinos | R$50,00
-  |  
-E2|BACK-END | R$10.500,00
-E2.1|Criação de  Rotas | R$ 1.800,00
-E2.1.1|Rota de   Cliente(Usuário) | R$400,00
-E2.1.2|Rota de   Personal(Usuário) | R$400,00
-E2.1.3|Rota de Admin | R$500,00
-E2.1.4|Rota de Compra | R$500,00
-  |  
-E2.2|Criação de   Collections | R$1.000,00
-E2.2.1|Integração com   MongoDB | R$ 1.000,00
-  |  
-E2.3|Modelagem de   Banco | R$2.350,00
-E2.3.1|Cliente | R$350,00
-E2.3.2|Personal | R$350,00
-E2.3.3|Admin | R$1.000,00
-E2.3.4|Compra | R$650,00
-  |  
-E2.4|Criação de   Serviços | R$3.550,00
-E2.4.1|Serviço de   cliente | R$775,00
-E2.4.2|Serviço de   personal | R$775,00
-E2.4.3|Serviço de   admin | R$1.000,00
-E2.4.4|Serviço de   compra | R$1.000,00
-  |  
-E2.5|Teste | R$500,00
-E2.5.1|Teste de   plataforma | R$500,00
-  |  
-E2.6|Conclusão | R$1.300,00
-E2.6.1|Integração   Front-End | R$1.200,00
-E2.6.2|Entrega do   Documento | R$100,00
 
+Atividades | Custo
+-- | --
+GERÊNCIA | R$  6.622,00
+Termo de Abertura do Projeto | R$  250,00
+Planejamento de Escopo | R$  450,00
+Planejamento de Custo | R$  550,00
+Planejamento de Comunicação | R$  450,00
+Monitoramento e controle | R$  800,00
+Margem de Contingência de Riscos | R$  4.122,00
+  |  
+PROTOTIPAGEM | R$  1.830,00
+Business Case | R$  200,00
+Processo de negócio | R$  410,00
+Brainstorming e discussão | R$  150,00
+Definição dos casos de Uso | R$  310,00
+Matriz perfil x funcionalidade | R$  380,00
+Construção de matriz | R$  380,00
+  |  
+FRONT-END | R$  8.070,00
+Protótipo em HTML | R$  2.180,00
+Tela Cadastro | R$  200,00
+Tela Login | R$  200,00
+Tela área FIT | R$  350,00
+Tela treinos | R$  260,00
+Tela buscar personais | R$  300,00
+Tela personal | R$  300,00
+Tela anamnese | R$  220,00
+Tela montar treino | R$  350,00
+React | R$  2.860,00
+Criação de Rotas | R$  500,00
+Rota de Cadastro | R$  300,00
+Rota de Login | R$  300,00
+Rota de Perfil | R$  320,00
+Rota de Busca | R$  400,00
+Rota de Personal Trainer | R$  320,00
+Rota de Consultoria | R$  120,00
+Rota de Compra | R$  420,00
+Rota de Treinos | R$  180,00
+Gerenciamento de Eventos | R$  1.350,00
+Evento de cadastro | R$  210,00
+Evento de Login | R$  210,00
+Evento de atualização | R$  200,00
+Evento de Busca | R$  150,00
+Evento de detalhar informações de personais | R$  130,00
+Evento de realizar co | R$  140,00
+Evento de página inicial | R$  200,00
+Evento de vizualizar | R$  110,00
+Componentização de páginas | R$  1.180,00
+Página de Cadastro | R$  150,00
+Página de Login | R$  120,00
+Página de Perfil | R$  110,00
+Página de busca | R$  150,00
+Página de personal trainer | R$  160,00
+Página de realizar consulta | R$  170,00
+Página de treino | R$  100,00
+Página Inicial | R$  220,00
+Gerenciamento de Estados | R$  500,00
+Estado de cadastro | R$  100,00
+Estado de perfil | R$  100,00
+Estado de busca | R$  100,00
+Estado de Personal | R$  50,00
+Estado de compra | R$  100,00
+Estado de treinos | R$  50,00
+  |  
+BACK-END | R$  9.200,00
+Criação de Rotas | R$  1.400,00
+Rota de Cliente(Usuário) | R$  300,00
+Rota de Personal(Usuário) | R$  300,00
+Rota de Admin | R$  400,00
+Rota de Compra | R$  400,00
+Criação de Collections | R$  1.000,00
+Integração com Mo | R$  1.000,00
+Modelagem de Banco | R$  2.050,00
+Cliente | R$  350,00
+Personal | R$  350,00
+Admin | R$  700,00
+Compra | R$  650,00
+Criação de Serviços | R$  2.950,00
+Serviço de cliente | R$  675,00
+Serviço de personal | R$  675,00
+Serviço de admin | R$  800,00
+Serviço de compra | R$  800,00
+Teste | R$  500,00
+Teste de plataforma | R$  500,00
+Conclusão | R$  1.300,00
+Integração Front-End | R$  1.200,00
+Entrega do Documento | R$  100,00
 
 # Plano de Qualidade
 
