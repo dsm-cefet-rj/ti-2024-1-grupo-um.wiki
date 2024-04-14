@@ -112,3 +112,19 @@ Critérios de Sucesso do Projeto: O projeto será considerado bem-sucedido se co
 - Adesão ao orçamento aprovado.
 - Alcançar uma taxa de satisfação do cliente de pelo menos 90%.
 - Entrega de todos os principais marcos e entregáveis.
+
+# CEFIT Business Case Simplificado
+
+## 1. Escopo do Projeto
+
+- Desenvolver uma interface user-friendly para facilitar a busca por profissionais de educação física;
+- Integrar o sistema de cadastro de usuário, com perfis individuais para usuários comuns e personal trainers;
+- Implementar funcionalidades que permitam aos usuários criarem seus próprios treinos personalizados;
+- Implementar um recurso capaz de avaliar as necessidades e objetivos individuais dos usuários através da anamnese;
+- Criar um catálogo de personal trainers, com informações detalhadas sobre especializações e experiencia;
+- Desenvolver ou adquirir uma interface de pagamento seguro para transações entre usuários e personal trainers.
+
+## 2. Benefícios
+
+## 3. Retorno de Investimento (ROI)
+
