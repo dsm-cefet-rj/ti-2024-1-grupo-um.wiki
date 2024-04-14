@@ -126,5 +126,9 @@ Critérios de Sucesso do Projeto: O projeto será considerado bem-sucedido se co
 
 ## 2. Benefícios
 
+Link da planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/11978994729_cefet-rj_br/Ee_Co1_oqcBLplUzGy_H9csBeqOSFpEY1QJcDQeV1sR28Q?e=qoxeMT
+
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-um/assets/134006034/586ac7ec-58b2-4359-a2d7-9b1e81d997e4)
+
 ## 3. Retorno de Investimento (ROI)
 
