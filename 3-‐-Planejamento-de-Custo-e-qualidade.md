@@ -5,7 +5,7 @@ Levando em consideração os custos de desenvolvimento do projeto e uma margem d
 | Margem | Orçamento Total | Orçamento Planejamento | Orçamento Execução |
 |--------|--------------------|------------------------|------------|
 | 0% | R$16600 | R$3320 | R$13280 |
-| 50% | R$24900 | R$4980 | R$19920 |
+| 64% | R$25722 | R$8452 | R$17270 |
 
 # Plano de custos
 
