@@ -125,7 +125,7 @@ O principal objetivo de qualidade é assegurar que o projeto CEFIT seja concluí
 
 ## Ferramentas 
 
-- Comunicação entre as partes (Microsoft Teams e WhatsApp)
+- Comunicação entre as partes (Microsoft Teams)
 - Software para a gerencia do projeto(Project Libre)
 - Software para programação e realização de testes para garantir a qualidade do software (Visual Studio Code)
 - Repositório Online para monitorar o progresso do projeto (GitHub)
