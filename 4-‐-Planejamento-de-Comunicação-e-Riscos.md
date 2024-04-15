@@ -45,7 +45,7 @@ Gestão | Falta de documentação do   processo | 2 | 1 | Prevenir | •Document
 
 Link da planilha: https://docs.google.com/spreadsheets/d/1455BVVCkdBhUIvKJeG46x1r-dT815I4kFrPcWdbBtFk/edit?usp=sharing
 
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-um/assets/147839981/ff8ff3fa-b956-40b3-b850-4fd1c72125ed)
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-um/assets/134006034/769e70ff-12c3-43d8-abca-2dba88cdee93)
 
 
 
