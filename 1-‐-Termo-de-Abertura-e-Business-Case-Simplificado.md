@@ -19,9 +19,11 @@ O CEFIT tem como objetivo proporcionar uma experiência única e personalizada p
 
 ###  Critérios de Sucesso:
 
+O projeto será considerado bem-sucedido se conseguir atender aos objetivos:
+
 - O projeto deve ser implementado dentro dos limites de prazo e orçamento estipulados.
 - Ter uma taxa de conversão de 40-60% de usuários registrados para usuários ativos.
-
+- Entrega de todos os principais marcos e entregáveis.
 
 ## 4. Requisitos de Alto Nível
 
@@ -80,15 +82,6 @@ disposição, que ajudarão a dar todo o suporte necessário para os usuários a
 - **Entrega do Produto Final:** Todos os artefatos e componentes do projeto devem ser concluídos e entregues até a data estipulada pelo professor da disciplina de Projeto de Software para Web.
 - **Demonstração Funcional:** O produto CEFIT deve estar em pleno funcionamento dentro dos critérios do professor, mostrando suas funcionalidades principais e com seu fluxo principal operante.
 - **Comprometimento e Comunicação Constante:** A equipe responsável pelo desenvolvimento do CEFIT deve demonstrar comprometimento do projeto, dedicando tempo e esforço adequado para tentar cumprir os prazos acordados e alcançar objetivos definidos. É essencial que haja uma comunicação constante e eficaz entre todos os membros do grupo, garantindo que todos estejam alinhados com os objetivos, tarefas atribuídas e quaisquer problemas ou desafios enfrentados durante o desenvolvimento do projeto.
-
-## 10. Requisitos de Aprovação do Projeto
-
-Critérios de Sucesso do Projeto: O projeto será considerado bem-sucedido se conseguir atender aos objetivos:
-
-- Conclusão dentro do prazo estabelecido.
-- Adesão ao orçamento aprovado.
-- Alcançar uma taxa de satisfação do cliente de pelo menos 90%.
-- Entrega de todos os principais marcos e entregáveis.
 
 # CEFIT Business Case Simplificado
 
