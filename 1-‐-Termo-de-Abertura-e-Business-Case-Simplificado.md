@@ -102,6 +102,8 @@ Link da planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/11978994729
 
 ## 3. Retorno de Investimento (ROI)
 Link da planilha: https://1drv.ms/x/s!AmA5u69mPhYYlfMi9mdMT457_hnCew
-![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-um/assets/147839981/3d046e64-a03b-45bf-8556-56d0ff787123)
+
+![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-um/assets/134006034/bbe635ea-4ea7-4a31-ab18-c5ee0a164b98)
+
 
 
