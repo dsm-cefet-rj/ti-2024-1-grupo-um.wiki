@@ -1,5 +1,7 @@
 # 1. EAP (Estrutura Analítica do Projeto - WBS)
 
+Link: https://www.canva.com/design/DAGAddru3U4/HTQtmV8gtTjrxP9KgX13Ew/edit?utm_content=DAGAddru3U4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
 ![CEFIT](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-um/assets/134006034/f04b2599-3411-4ca6-966c-973bf611277c)
 
 # 2. Cronograma do Projeto
