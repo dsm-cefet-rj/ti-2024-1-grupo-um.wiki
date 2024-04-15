@@ -119,7 +119,6 @@ O principal objetivo de qualidade é assegurar que o projeto CEFIT seja concluí
 - Serão realizadas revisões de código entre os membros da equipe para identificar e corrigir erros de programação.
 - Relatórios de status semanais serão preparados pelo gerente de projeto para fornecer atualizações sobre o progresso do projeto.
 - Relatórios de testes serão documentados para registrar resultados e quaisquer problemas identificados durante os testes.
-- Serão conduzidas pesquisas de satisfação do cliente para avaliar o nível de satisfação em relação ao produto entregue.
 - A equipe de gerência de projeto monitorará continuamente o progresso do projeto em relação ao cronograma e ao orçamento estabelecidos.
 
 ## Ferramentas 
