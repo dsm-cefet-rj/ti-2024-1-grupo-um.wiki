@@ -3,7 +3,6 @@
 ## 1. Disposições Gerais
 
 - Este documento refere-se ao projeto "CEFIT", que é implementado pela organização "CEFIT".
-- O Termo de Abertura do Projeto formula os requisitos práticos e documenta a descrição de alto nível do produto, serviço ou outro entregável que deve atender a esses requisitos e será resultado do projeto.
 - O Termo de Abertura do Projeto é emitido e assinado pelo Iniciador ou Patrocinador do projeto e legitima formalmente a existência do projeto. Ele fornece ao Gerente de Projeto a autoridade para utilizar os ativos organizacionais nas operações do projeto.
 - O Termo de Abertura do Projeto aprovado formalmente inicia o projeto.
 - Se o projeto consistir em várias fases, o Termo de Abertura do Projeto pode ser atualizado para verificar ou melhorar as decisões tomadas durante a iteração anterior do desenvolvimento do Termo de Abertura do Projeto. Nesse caso, o Termo de Abertura do Projeto é reemitido e assinado como emendado.
@@ -22,7 +21,7 @@ O CEFIT tem como objetivo proporcionar uma experiência única e personalizada p
 
 - O projeto deve ser implementado dentro dos limites de prazo e orçamento estipulados.
 - Ter uma taxa de conversão de 40-60% de usuários registrados para usuários ativos.
-- Manutenção de uma avaliação média de satisfação dos usuários de 4 estrelas ou mais.
+
 
 ## 4. Requisitos de Alto Nível
 
@@ -69,26 +68,14 @@ disposição, que ajudarão a dar todo o suporte necessário para os usuários a
 - Risco de insatisfação dos usuários com relação a experiencia que o site oferece, seja pelo uso ou pela qualidade dos treinos elaborados.
 - Risco de concorrência com outras plataformas semelhantes no mercado.
 
-## 7. Resumo do Cronograma de Marcos
+## 7. Recursos financeiros pré-aprovados
 
-| N°  | Marcos                                                  | Parte Responsável      | Prazo |
-|-----|---------------------------------------------------------|------------------------|----------|
-| 1.  | Desenvolvimento inicial da plataforma (apenas front-end)| Alunos Desenvolvedores| 3 semanas|
-| 2.  | Implementar sistema de cadastro e perfis                | Alunos Desenvolvedores| 3 semanas|
-| 3.  | Desenvolvimento do catálogo de personal trainers (apenas front-end)| Alunos Desenvolvedores| 3 semanas|
-| 4.  | Integrar funcionalidade de solicitar e pagar pelas consultorias| Alunos Desenvolvedores| 4 semanas|
-| 5.  | Lançamento da Área Fit com treinos disponíveis         | Alunos Desenvolvedores| 3 semanas|
-| 6.  | Fazer integração front-end e back-end                  | Alunos Desenvolvedores| 4 semanas|
-
-## 8. Recursos financeiros pré-aprovados
-
--	Montante aprovado: R$25.722 é o montante estipulado para a produção do projeto CEFIT.
+-	Montante aprovado: R$25.722 é o montante estipulado para a produção do projeto CEFIT. Os recursos financeiros aprovados para o projeto CEFIT têm validade ate 31 de julho de 2024. Qualquer saldo remanescente após essa data será revertido para o orçamento geral da instituição CEFET.
 -	Fonte de Financiamento: Os recursos financeiros serão provenientes do orçamento da instituição CEFET.
 -	Restrições de Despesas: As despesas relacionadas ao projeto devem estar alinhadas com o orçamento pré-aprovado.
--	Montante aprovado: Os recursos financeiros aprovados para o projeto CEFIT têm validade ate 31 de julho de 2024. Qualquer saldo remanescente após essa data será revertido para o orçamento geral da instituição CEFET.
 -	Responsabilidade de Gerenciamento Financeiro: O gerente de Projetos, da Equipe de Gerencia, será responsável por monitorar e controlar o orçamento do projeto.
 
-## 9. Stakeholders (Partes Interessadas)
+## 8. Stakeholders (Partes Interessadas)
 
 | Nome completo           | Posição/Organização | Papel no projeto                                                                                                                                                                                                                                  |
 |-------------------------|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -98,13 +85,13 @@ disposição, que ajudarão a dar todo o suporte necessário para os usuários a
 | Diogo Silveira Mendonça| Professor/Avaliador - CEFET | Professor responsável por avaliar o resultado do produto CEFIT e auxiliar/instruir os alunos gerenciadores.                                                                                                                                  |
 | Usuários finais        | Consumidores        | Os potenciais usuários finais do site CEFIT, são fundamentais para fornecer feedback sobre a usabilidade, funcionalidade e qualidade geral do produto, garantindo que atenda às suas necessidades e expectativas.                              |
 
-## 10. Critérios de término do projeto
+## 9. Critérios de término do projeto
 
 - **Entrega do Produto Final:** Todos os artefatos e componentes do projeto devem ser concluídos e entregues até a data estipulada pelo professor da disciplina de Projeto de Software para Web.
 - **Demonstração Funcional:** O produto CEFIT deve estar em pleno funcionamento dentro dos critérios do professor, mostrando suas funcionalidades principais e com seu fluxo principal operante.
 - **Comprometimento e Comunicação Constante:** A equipe responsável pelo desenvolvimento do CEFIT deve demonstrar comprometimento do projeto, dedicando tempo e esforço adequado para tentar cumprir os prazos acordados e alcançar objetivos definidos. É essencial que haja uma comunicação constante e eficaz entre todos os membros do grupo, garantindo que todos estejam alinhados com os objetivos, tarefas atribuídas e quaisquer problemas ou desafios enfrentados durante o desenvolvimento do projeto.
 
-## 11. Requisitos de Aprovação do Projeto
+## 10. Requisitos de Aprovação do Projeto
 
 Critérios de Sucesso do Projeto: O projeto será considerado bem-sucedido se conseguir atender aos objetivos:
 
