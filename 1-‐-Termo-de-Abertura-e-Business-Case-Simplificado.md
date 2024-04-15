@@ -44,16 +44,6 @@ profissional na prática de atividades físicas junto a crescente utilização d
 o foco em facilitar a busca por profissionais, o CEFIT disponibiliza um catálogo de profissionais a
 disposição, que ajudarão a dar todo o suporte necessário para os usuários alcançarem seus objetivos.
 
-###  Limites do projeto:
-
-- Desenvolvimento e lançamento da plataforma online
-- Cadastro e perfil de usuários e personal trainers
-- Elaboração da ficha de anamnese
-- Funcionalidade de busca e visualização de perfis de personal trainer
-- Processo de solicitação e pagamento das consultorias
-- Disponibilizar a área fit para que os alunos acessem seus treinos
-
-
 ### Principais entregáveis:
 
 - Site funcional do CEFIT
