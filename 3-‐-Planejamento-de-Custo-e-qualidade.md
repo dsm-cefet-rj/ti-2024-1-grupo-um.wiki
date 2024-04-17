@@ -118,6 +118,7 @@ O principal objetivo de qualidade é assegurar que o projeto CEFIT seja concluí
 ## Processo de Controle de Qualidade
 - Serão realizadas revisões de código entre os membros da equipe para identificar e corrigir erros de programação.
 - Relatórios de status semanais serão preparados pelo gerente de projeto para fornecer atualizações sobre o progresso do projeto.
+- Serão realizadas testes do software junto aos membros de desenvolvimento.
 - Relatórios de testes serão documentados para registrar resultados e quaisquer problemas identificados durante os testes.
 - A equipe de gerência de projeto monitorará continuamente o progresso do projeto em relação ao cronograma e ao orçamento estabelecidos.
 
