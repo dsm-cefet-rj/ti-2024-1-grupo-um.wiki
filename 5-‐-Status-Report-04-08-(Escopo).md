@@ -8,9 +8,14 @@
 |Impacto se a mudança não for efetuada| Possivelmente haverá uma baixa precisão nos reports que envolvam o monitoramento e o controle do escopo do projeto.|
 
 #  2. Status Report Escopo
-![image](https://github.com/user-attachments/assets/f3b8ea97-4b04-4c4d-9ecf-6152b6f9b6ef)
-![image](https://github.com/user-attachments/assets/ef879dbd-9ec3-4867-bf50-e2226871e1e3)
-![image](https://github.com/user-attachments/assets/babba74f-2856-4ba6-89c2-240303aa6d94)
+![image](https://github.com/user-attachments/assets/d3f8ea9c-2e2f-43b7-bdfc-90ebbe785ce5)
+![image](https://github.com/user-attachments/assets/f1d8b79c-d58b-493e-8d9d-a28a954e93c3)
+![image](https://github.com/user-attachments/assets/337d3520-b04a-478f-8186-cecd4df2cb42)
+![image](https://github.com/user-attachments/assets/a3ece9e1-667b-4b6d-8d79-eb8938951d41)
+![image](https://github.com/user-attachments/assets/c6542ef9-ee7d-42f3-acd0-515b1c1c2aaf)
+![image](https://github.com/user-attachments/assets/2b880fd7-d6f7-4ec2-b365-1ecf761d16df)
+
+
 
 ## 2.1 Conquistas
 - Tarefas Criação de rotas, modelagem e criação de serviços parcialmente finalizadas
