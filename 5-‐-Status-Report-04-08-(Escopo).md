@@ -10,12 +10,14 @@
 #  2. Status Report Escopo
 link da planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/11978994729_cefet-rj_br/Ebf5eUwPfWhDlptCpkadnecBFeyW8DgD7YliepPWqw9Lrg?e=Z0EUyh
 
-![image](https://github.com/user-attachments/assets/d3f8ea9c-2e2f-43b7-bdfc-90ebbe785ce5)
+![image](https://github.com/user-attachments/assets/e5ba1a0d-1bee-4d08-bfd7-ebe1c7fc80ff)
 ![image](https://github.com/user-attachments/assets/f1d8b79c-d58b-493e-8d9d-a28a954e93c3)
-![image](https://github.com/user-attachments/assets/337d3520-b04a-478f-8186-cecd4df2cb42)
-![image](https://github.com/user-attachments/assets/a3ece9e1-667b-4b6d-8d79-eb8938951d41)
-![image](https://github.com/user-attachments/assets/c6542ef9-ee7d-42f3-acd0-515b1c1c2aaf)
-![image](https://github.com/user-attachments/assets/2b880fd7-d6f7-4ec2-b365-1ecf761d16df)
+![image](https://github.com/user-attachments/assets/a249f685-8648-407d-9f6c-606ea2e4c6a2)
+![image](https://github.com/user-attachments/assets/2360d59a-7d8e-40c6-aa33-3aa8df29487a)
+![image](https://github.com/user-attachments/assets/5bc09af9-e419-4def-9870-d2e373e3fdde)
+![image](https://github.com/user-attachments/assets/e211ab86-9fb3-4e22-a00b-2d2b862cc547)
+![image](https://github.com/user-attachments/assets/27350486-8de4-4212-9d58-0f7e548816d9)
+
 
 
 
