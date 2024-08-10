@@ -4,6 +4,12 @@ Link: https://www.canva.com/design/DAGAddru3U4/HTQtmV8gtTjrxP9KgX13Ew/edit?utm_c
 
 ![CEFIT](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-um/assets/134006034/f04b2599-3411-4ca6-966c-973bf611277c)
 
+## 1.2 EAP( após o pedido de mudança)
+Link: https://www.canva.com/design/DAGAddru3U4/HTQtmV8gtTjrxP9KgX13Ew/edit
+
+![image](https://github.com/user-attachments/assets/d2e7066c-9c1b-42c5-adec-ee587718da68)
+
+
 # 2. Cronograma do Projeto
 
 ![image](https://github.com/user-attachments/assets/e1d6ce51-7805-42a4-bb00-5ac640b2a902)
