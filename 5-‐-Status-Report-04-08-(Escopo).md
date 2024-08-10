@@ -8,9 +8,9 @@
 |Impacto se a mudança não for efetuada| Possivelmente haverá uma baixa precisão nos reports que envolvam o monitoramento e o controle do escopo do projeto.|
 
 #  2. Status Report Escopo
-link da planilha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/11978994729_cefet-rj_br/Ebf5eUwPfWhDlptCpkadnecBFeyW8DgD7YliepPWqw9Lrg?e=Z0EUyh
+link da planilha: https://1drv.ms/x/s!AhFOrlm790SDg78zTs58Es0LC0rwBw?e=Lb5kAG
 
-![image](https://github.com/user-attachments/assets/e5ba1a0d-1bee-4d08-bfd7-ebe1c7fc80ff)
+![image](https://github.com/user-attachments/assets/0e25221b-f1bc-484d-8523-ac3b5e46a4c6)
 ![image](https://github.com/user-attachments/assets/f1d8b79c-d58b-493e-8d9d-a28a954e93c3)
 ![image](https://github.com/user-attachments/assets/a249f685-8648-407d-9f6c-606ea2e4c6a2)
 ![image](https://github.com/user-attachments/assets/2360d59a-7d8e-40c6-aa33-3aa8df29487a)
