@@ -2,17 +2,20 @@
 
 link da planilha: https://onedrive.live.com/edit?id=8344F7BB59AE4E11!57271&resid=8344F7BB59AE4E11!57271&ithint=file%2cxlsx&authkey=!AHp9D74kXqxVTOk&wdo=2&cid=8344f7bb59ae4e11
 
-![image](https://github.com/user-attachments/assets/6ee50fb3-2c79-4799-8286-cec9003a9965)
+![image](https://github.com/user-attachments/assets/34b9a3e3-6097-449d-a77e-b896c48382cd)
 
 ![image](https://github.com/user-attachments/assets/30cc097e-d2b8-4ead-9363-0384d603b41c)
 
-![image](https://github.com/user-attachments/assets/b797e95b-8e51-4b4b-bf8e-d5ee58cfad8f)
+![image](https://github.com/user-attachments/assets/d1d42a60-55b0-45ac-b562-6985b22587af)
 
-![image](https://github.com/user-attachments/assets/aed8b3b0-960a-4219-897c-ee78fc9f63fe)
+![image](https://github.com/user-attachments/assets/a5cb4f86-5675-4d7b-85a5-2aad376e487d)
 
-![image](https://github.com/user-attachments/assets/05436f59-ba8e-4feb-b68e-bda561344766)
+![image](https://github.com/user-attachments/assets/22da5db4-1c94-4db4-a83d-ff20ba7605ae)
 
-![image](https://github.com/user-attachments/assets/b6d01675-e842-430e-a4e7-17b953f79b0f)
+![image](https://github.com/user-attachments/assets/c7cadf0c-577b-49e8-9431-bd636b777941)
+
+![image](https://github.com/user-attachments/assets/c636e513-bad7-49d1-98b1-247e042fe2b2)
+
 
 link planilha Custo Real: https://1drv.ms/x/s!AhFOrlm790SDg787SaQYDdlyNvQpZA?e=9n444u
 
