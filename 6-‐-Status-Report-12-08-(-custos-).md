@@ -14,6 +14,8 @@ link da planilha: https://onedrive.live.com/edit?id=8344F7BB59AE4E11!57271&resid
 
 ![image](https://github.com/user-attachments/assets/b6d01675-e842-430e-a4e7-17b953f79b0f)
 
+link planilha Custo Real: https://1drv.ms/x/s!AhFOrlm790SDg787SaQYDdlyNvQpZA?e=9n444u
+
 ## 1.1. Conquistas
 - Rotas de aluno finalizada, todas as modelagens tambem foram finalizadas e os serviços de aluno foram finalizados.
 ## 1.2. Problemas
