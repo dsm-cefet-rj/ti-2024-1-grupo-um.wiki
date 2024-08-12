@@ -1,11 +1,11 @@
 # Orçamento do Projeto
 
-Levando em consideração os custos de desenvolvimento do projeto e uma margem de 64% para custos de prevenção e avaliação do software e também custos de falhas internas e falhas externas, compreendemos que o orçamento do projeto precisa ser de R$ 25.722,00, com a previsão dos custos de investimento inicial estando entre os valores de orçamento total apresentados na tabela abaixo.
+Levando em consideração os custos de desenvolvimento do projeto e uma margem(margem contingencial e margem gerencial) de 51% para custos de prevenção e avaliação do software e também custos de falhas internas e falhas externas, compreendemos que o orçamento do projeto precisa ser de R$ 25.722,00, com a previsão dos custos de investimento inicial estando entre os valores de orçamento total apresentados na tabela abaixo.
 
 | Margem | Orçamento Total | Orçamento Planejamento | Orçamento Execução |
 |--------|--------------------|------------------------|------------|
 | 0% | R$16600 | R$3320 | R$13280 |
-| 64% | R$25722 | R$8452 | R$17270 |
+| 51% | R$25086 | R$ 11806 | R$13280 |
 
 # Plano de custos
 
@@ -13,7 +13,7 @@ Link da planilha: https://docs.google.com/spreadsheets/d/1wlmyq-Z23mlVYLlQuunjHR
 
 
 Orçamento Inicial
-R$  25.722,00
+R$  25.086,00
 
 
 Atividades | Custo
