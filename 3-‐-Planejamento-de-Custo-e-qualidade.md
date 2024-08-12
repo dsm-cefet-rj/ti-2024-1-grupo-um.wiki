@@ -1,6 +1,6 @@
 # Orçamento do Projeto
 
-Levando em consideração os custos de desenvolvimento do projeto e uma margem(margem contingencial e margem gerencial) de 51% para custos de prevenção e avaliação do software e também custos de falhas internas e falhas externas, compreendemos que o orçamento do projeto precisa ser de R$ 25.722,00, com a previsão dos custos de investimento inicial estando entre os valores de orçamento total apresentados na tabela abaixo.
+Levando em consideração os custos de desenvolvimento do projeto e uma margem(margem contingencial e margem gerencial) de 51% para custos de prevenção e avaliação do software e também custos de falhas internas e falhas externas, compreendemos que o orçamento do projeto precisa ser de R$ 25.086,00, com a previsão dos custos de investimento inicial estando entre os valores de orçamento total apresentados na tabela abaixo.
 
 | Margem | Orçamento Total | Orçamento Planejamento | Orçamento Execução |
 |--------|--------------------|------------------------|------------|
@@ -9,7 +9,7 @@ Levando em consideração os custos de desenvolvimento do projeto e uma margem(m
 
 # Plano de custos
 
-Link da planilha: https://docs.google.com/spreadsheets/d/1wlmyq-Z23mlVYLlQuunjHRvg3-luS-B_I7vWH9xe4V8/edit?usp=sharing
+Link da planilha: https://1drv.ms/x/s!AhFOrlm790SDg7854zB9_EG-oo62Pg?e=ALhXGg
 
 
 Orçamento Inicial
@@ -18,91 +18,120 @@ R$  25.086,00
 
 Atividades | Custo
 -- | --
-GERÊNCIA | R$  6.622,00
-Termo de Abertura do Projeto | R$  250,00
-Planejamento de Escopo | R$  450,00
-Planejamento de Custo | R$  550,00
-Planejamento de Comunicação | R$  450,00
-Monitoramento e controle | R$  800,00
-Margem de Contingência de Riscos | R$  4.122,00
+GERÊNCIA | R$  1.770,00
+Termo de   Abertura do Projeto | R$ 320,00
+Planejamento   de Escopo | R$ 250,00
+Planejamento   de Custo | R$  350,00
+Planejamento   de Comunicação | R$  350,00
+Monitoramento   e controle | R$ 500,00
+Margem | R$ 8.486,00
+Margem de   contigência | R$ 7.470,00
+Margem   gerencial | R$ 1.016,00
   |  
-PROTOTIPAGEM | R$  1.830,00
-Business Case | R$  200,00
-Processo de negócio | R$  410,00
-Brainstorming e discussão | R$  150,00
-Definição dos casos de Uso | R$  310,00
-Matriz perfil x funcionalidade | R$  380,00
-Construção de matriz | R$  380,00
+PROTOTIPAGEM | R$ 1.550,00
+Business Case | R$ 160,00
+Processo de   negócio | R$ 320,00
+Brainstorming   e discussão | R$ 250,00
+Definição dos   casos de Uso | R$ 310,00
+Matriz perfil   x funcionalidade | R$ 250,00
+Construção de   matriz | R$ 260,00
   |  
-FRONT-END | R$  8.070,00
-Protótipo em HTML | R$  2.180,00
-Tela Cadastro | R$  200,00
-Tela Login | R$  200,00
-Tela área FIT | R$  350,00
-Tela treinos | R$  260,00
-Tela buscar personais | R$  300,00
-Tela personal | R$  300,00
-Tela anamnese | R$  220,00
-Tela montar treino | R$  350,00
-React | R$  2.860,00
-Criação de Rotas | R$  500,00
-Rota de Cadastro | R$  300,00
-Rota de Login | R$  300,00
-Rota de Perfil | R$  320,00
-Rota de Busca | R$  400,00
-Rota de Personal Trainer | R$  320,00
-Rota de Consultoria | R$  120,00
-Rota de Compra | R$  420,00
-Rota de Treinos | R$  180,00
-Gerenciamento de Eventos | R$  1.350,00
-Evento de cadastro | R$  210,00
-Evento de Login | R$  210,00
-Evento de atualização | R$  200,00
-Evento de Busca | R$  150,00
-Evento de detalhar informações de personais | R$  130,00
-Evento de realizar co | R$  140,00
-Evento de página inicial | R$  200,00
-Evento de vizualizar | R$  110,00
-Componentização de páginas | R$  1.180,00
-Página de Cadastro | R$  150,00
-Página de Login | R$  120,00
-Página de Perfil | R$  110,00
-Página de busca | R$  150,00
-Página de personal trainer | R$  160,00
-Página de realizar consulta | R$  170,00
-Página de treino | R$  100,00
-Página Inicial | R$  220,00
-Gerenciamento de Estados | R$  500,00
-Estado de cadastro | R$  100,00
-Estado de perfil | R$  100,00
-Estado de busca | R$  100,00
-Estado de Personal | R$  50,00
-Estado de compra | R$  100,00
-Estado de treinos | R$  50,00
+FRONT-END | R$ 5.950,00
+Protótipo em   HTML | R$ 1.220,00
+Tela Cadastro | R$ 120,00
+Tela Login | R$ 120,00
+Tela área FIT | R$ 230,00
+Tela treinos | R$ 110,00
+Tela buscar   personais | R$ 160,00
+Tela personal | R$ 120,00
+Tela anamnese | R$ 210,00
+Tela montar   treino | R$ 150,00
+React | R$ 1.540,00
+Criação de   index de Rotas | R$ 100,00
+Rota de   Cadastro | R$ 120,00
+Rota de Login | R$ 110,00
+Rota de Perfil | R$ 110,00
+Rota de erro | R$ 110,00
+Rota de   Personal Trainer | R$ 110,00
+Rota de aluno | R$ 110,00
+Rota de   anamnese | R$ 110,00
+Rota de   Treinos | R$ 110,00
+Rota de adição   de treinos | R$ 110,00
+Rota de Home | R$ 110,00
+Rota de Meus   alunos | R$ 110,00
+Rota de   personal treino | R$ 110,00
+Rota de   Pagamento | R$ 110,00
+Gerenciamento   de Eventos | R$ 1.040,00
+Evento de   cadastro | R$ 130,00
+Evento de   Login | R$ 130,00
+Evento de   atualização de usuario | R$ 150,00
+Evento de   Busca | R$ 150,00
+Evento de   detalhar informações de personais | R$ 130,00
+Evento de   realizar pagamento | R$ 140,00
+Evento de   página inicial | R$ 100,00
+Evento de   vizualizar personal | R$ 110,00
+Componentização   de páginas | R$ 1.650,00
+Página de   adição de treinos | R$ 120,00
+Página de   aluno | R$ 100,00
+Página de   anamnese | R$ 130,00
+Página de   area Fit | R$ 140,00
+Página de   cadastro | R$ 100,00
+Página de   erro | R$ 120,00
+Página Home | R$ 110,00
+Página de   login | R$ 110,00
+Página de   Meus alunos | R$ 150,00
+Página de   pagamento | R$ 170,00
+Página de   perfil | R$ 100,00
+Página   personal treino | R$ 100,00
+Pagina personal | R$ 100,00
+Página de treinos | R$ 100,00
+Gerenciamento   de Estados | R$ 500,00
+Estado de   cadastro | R$ 100,00
+Estado de   perfil | R$ 100,00
+Estado de   busca | R$ 100,00
+Estado de   Personal | R$ 50,00
+Estado de   compra | R$ 100,00
+Estado de   treinos | R$ 50,00
   |  
-BACK-END | R$  9.200,00
-Criação de Rotas | R$  1.400,00
-Rota de Cliente(Usuário) | R$  300,00
-Rota de Personal(Usuário) | R$  300,00
-Rota de Admin | R$  400,00
-Rota de Compra | R$  400,00
-Criação de Collections | R$  1.000,00
-Integração com Mo | R$  1.000,00
-Modelagem de Banco | R$  2.050,00
-Cliente | R$  350,00
-Personal | R$  350,00
-Admin | R$  700,00
-Compra | R$  650,00
-Criação de Serviços | R$  2.950,00
-Serviço de cliente | R$  675,00
-Serviço de personal | R$  675,00
-Serviço de admin | R$  800,00
-Serviço de compra | R$  800,00
-Teste | R$  500,00
-Teste de plataforma | R$  500,00
-Conclusão | R$  1.300,00
-Integração Front-End | R$  1.200,00
-Entrega do Documento | R$  100,00
+BACK-END | R$ 6.730,00
+Criação de   Rotas | R$ 720,00
+Rota de aluno | R$ 100,00
+Rota de anamnese | R$ 100,00
+Rota de exercicios | R$ 120,00
+Rota de formulario de   treino | R$ 100,00
+Rota de Personal | R$ 100,00
+Rota de treinos | R$ 100,00
+Rota de usuario | R$ 100,00
+Criação de   Collections | R$ 900,00
+Integração com   MongoDB | R$ 900,00
+Modelagem de   Banco | R$ 1.030,00
+Anamnese | R$ 120,00
+aluno | R$ 120,00
+Exercicios | R$ 200,00
+Formulario de treinos | R$ 200,00
+Personal | R$ 120,00
+treinos | R$ 120,00
+usuario | R$ 150,00
+  |  
+Criação de   Serviços | R$ 2.580,00
+Serviço de anamnese | R$ 350,00
+Serviço de aluno | R$ 375,00
+Serviço de exercicios | R$ 415,00
+Serviço de formulario de treinos | R$ 420,00
+Serviço de Personal | R$ 320,00
+Serviço de treinos | R$ 350,00
+Serviço de usuarios | R$ 350,00
+  |  
+Autenticação   com jwt | R$ 250,00
+Coors | R$ 100,00
+Documentação de Api rest | R$ 250,00
+  |  
+Teste | R$ 500,00
+Teste de   plataforma | R$ 500,00
+Conclusão | R$ 1.000,00
+Integração   Front-End | R$ 900,00
+Entrega do   Documento | R$ 100,00
+
 
 # Plano de Qualidade
 
