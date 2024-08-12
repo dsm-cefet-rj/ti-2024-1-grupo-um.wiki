@@ -15,15 +15,15 @@ link da planilha: https://onedrive.live.com/edit?id=8344F7BB59AE4E11!57271&resid
 ![image](https://github.com/user-attachments/assets/b6d01675-e842-430e-a4e7-17b953f79b0f)
 
 ## 1.1. Conquistas
-Rotas de aluno finalizada, todas as modelagens tambem foram finalizadas e os serviços de aluno foram finalizados.
+- Rotas de aluno finalizada, todas as modelagens tambem foram finalizadas e os serviços de aluno foram finalizados.
 ## 1.2. Problemas
-Há alguns entregáveis com prazos vencidos, como por exemplo: rotas de treinos e exercicios, alem dos seus respectivos serviços.
+- Há alguns entregáveis com prazos vencidos, como por exemplo: rotas de treinos e exercicios, alem dos seus respectivos serviços.
 
 ## 1.3. Riscos
-Com os entregáveis atrasados, possivelmente pode resultar em atrasos em outras tarefas.
+- Com os entregáveis atrasados, possivelmente pode resultar em atrasos em outras tarefas.
 
 ## 1.4 Principais mudanças e solicitações de mudança
-Não há nenhuma solicitação de mudança.
+- Não há nenhuma solicitação de mudança.
 
 ## 1.5 Próximos Passos
-Entregar as tarefas atrasadas e iniciar os proximas tarefas para que sejam entregues a tempo
+- Entregar as tarefas atrasadas e iniciar os proximas tarefas para que sejam entregues a tempo
