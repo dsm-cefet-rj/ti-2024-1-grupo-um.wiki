@@ -7,7 +7,7 @@ Link: https://www.canva.com/design/DAGNnGMms0M/K60_65250fsA89IdDPZzRg/edit?utm_c
 ## 1.2 EAP( após o pedido de mudança)
 Link: https://www.canva.com/design/DAGAddru3U4/HTQtmV8gtTjrxP9KgX13Ew/edit
 
-![image](https://github.com/user-attachments/assets/d2e7066c-9c1b-42c5-adec-ee587718da68)
+![image](https://github.com/user-attachments/assets/ab287763-6942-4ff2-922e-3c5b23489488)
 
 
 # 2. Cronograma do Projeto
