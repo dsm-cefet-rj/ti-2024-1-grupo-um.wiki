@@ -16,7 +16,7 @@ link da planilha: https://1drv.ms/x/s!AhFOrlm790SDg79RjCnUl_yZ4W8dZw?e=bzrFxj
 - Serviço de formulario de treinos finalizados.
 
 ## 1.2. Problemas
-- Ainda há pendencias de entregáveis para serem entregues, que são os serviços de treinos e de exercícios.
+- Ainda há pendencias de entregáveis para serem entregues, que são os serviços de treinos, de exercícios e de personal.
 ## 1.3. Riscos
 - Entregáveis atrasados podem afetar o andamento do projeto.
 ## 1.4. Principais mudanças e solicitações de mudança.
