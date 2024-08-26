@@ -1,5 +1,7 @@
 # 1 - Status Report
 
+Link planilha: https://1drv.ms/x/s!AhFOrlm790SDg79bN-b3r_dbOTabPg?e=NNUO9U
+
 ![image](https://github.com/user-attachments/assets/af14de51-f0c2-43ae-b61c-e53f897c11e8)
 
 ![image](https://github.com/user-attachments/assets/b3d880f5-bc34-4522-9b21-a0a431026701)![image](https://github.com/user-attachments/assets/a1fb09cb-43ce-42ca-963c-2adeb57767b7)
