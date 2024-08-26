@@ -66,11 +66,11 @@ Link planilha: https://1drv.ms/x/s!AhFOrlm790SDg79Xlt0DajYvhYGKhg?e=apGwtl
 ![image](https://github.com/user-attachments/assets/d4e2df93-beb9-4b38-9772-be862ec76cda)
 
 ## 3.1 - Justificativas para diferença entre o engajamento planejado e desejado
-- 1° Diferença
-O gerente, Vinicius Saidy, estava sempre a frente do gerenciamento, engajando a equipe de gerencia a realizar as atividades e comunicando com a equipe de psw.
+### 1° Diferença
+- O gerente, Vinicius Saidy, estava sempre a frente do gerenciamento, engajando a equipe de gerencia a realizar as atividades e comunicando com a equipe de psw.
 
-- 2° Diferença
-O desenvolvedor, Caio santos, estava sempre a frente do desenvolvimento, engajando a equipe de psw a realizar as tarefas do escopo e auxiliando os membros tecnicamente.
+### 2° Diferença
+ - O desenvolvedor, Caio santos, estava sempre a frente do desenvolvimento, engajando a equipe de psw a realizar as tarefas do escopo e auxiliando os membros tecnicamente.
 
-- 3° Diferença
-O desenvolvedor, Vinicius Pessanha, por problemas pessoais, necessitou sair do projeto.
+### 3° Diferença
+- O desenvolvedor, Vinicius Pessanha, por problemas pessoais, necessitou sair do projeto.
