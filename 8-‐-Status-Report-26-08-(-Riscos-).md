@@ -29,20 +29,24 @@
 - Buscar entregar a parte de HTTPS dos tópicos especiais.
 - Terminar a autenticação por JWT.
 
-# 2 - Análise de riscos
+# 2 - Riscos
 
-![image](https://github.com/user-attachments/assets/92a3f08a-6a74-4e58-93ae-80744bf34e9a)
+link planilha: https://1drv.ms/x/s!AhFOrlm790SDg79ZrvDkNQkpWcx3rA?e=7n2TCQ
 
-# 2.1 - Imprevistos durante o projeto
+![image](https://github.com/user-attachments/assets/7d4eb3bd-a318-44ae-849b-1b87a093023f)
+
+## 2.1 - Riscos que Ocorreram
+### 2.1.1 - N° 7
+### Atrasos de entregáveis
+- Devido a saída de um membro da equipe de psw, houve atrasos de entregáveis.
+
+### 2.1.2 - N° 8
 ### Alteração do cronograma
 - Devido a greve que aconteceu durante o período do projeto, houve a necessidade de alteração do cronograma de marcos que havia sido planejado anteriormente. 
 
 ### Saída de um Membro da equipe
 - Devido a problemas pessoais, houve a evasão de um membro da equipe de psw.
 
-# 2.1.1 - Ausência ou atrasos de entregáveis
-### Atrasos de entregáveis
-- Devido a saída de um membro da equipe de psw, houve atrasos de entregáveis.
 
 # 2.2 - Ações de mitigação e contingência.
 ### Alteração do cronograma
@@ -54,10 +58,19 @@
 - Contingenciar: Realizar o remanejamento das funções dos membros para suprir a evasão.
 
 ### Atrasos de entregáveis
-- Mitigar: Marcar reuniões diárias para realizar um acompanhamento mais preciso do projeto.
+- Mitigar: Manter um cronograma realista e um escopo bem definido.
 - Contingenciar: Utilizar o orçamento de contingencia para remunerar as horas extras, a fim de resolver os atrasos.
 
-# 2 - Análise de partes interessadas.
+# 3 - Análise de partes interessadas.
 Link planilha: https://1drv.ms/x/s!AhFOrlm790SDg79Xlt0DajYvhYGKhg?e=apGwtl
 ![image](https://github.com/user-attachments/assets/d4e2df93-beb9-4b38-9772-be862ec76cda)
 
+## 3.1 - Justificativas para diferença entre o engajamento planejado e desejado
+- 1° Diferença
+O gerente, Vinicius Saidy, estava sempre a frente do gerenciamento, engajando a equipe de gerencia a realizar as atividades e comunicando com a equipe de psw.
+
+- 2° Diferença
+O desenvolvedor, Caio santos, estava sempre a frente do desenvolvimento, engajando a equipe de psw a realizar as tarefas do escopo e auxiliando os membros tecnicamente.
+
+- 3° Diferença
+O desenvolvedor, Vinicius Pessanha, por problemas pessoais, necessitou sair do projeto.
