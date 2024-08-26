@@ -14,7 +14,7 @@ Link planilha: https://1drv.ms/x/s!AhFOrlm790SDg79bN-b3r_dbOTabPg?e=NNUO9U
 
 ![image](https://github.com/user-attachments/assets/dfcfd2e3-d1f3-42db-b0b6-57432e126070)
 
-Link planilha custos semanais: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/11978994729_cefet-rj_br/Eap1FvMVlYJKq5z_PT83e5sBzwOT330l6I6QQnjNAt9wCg?e=fO6XJy
+Link planilha custos semanais: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/11978994729_cefet-rj_br/Eap1FvMVlYJKq5z_PT83e5sBzwOT330l6I6QQnjNAt9wCg?e=pYSa0B
 ## 1.1. Conquistas 
 - Serviços de treinos, personal e de exercícios foram finalizadas.
 - Tópicos especiais parcialmente finalizados
