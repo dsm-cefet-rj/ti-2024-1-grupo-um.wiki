@@ -58,3 +58,6 @@
 - Contingenciar: Utilizar o orçamento de contingencia para remunerar as horas extras, a fim de resolver os atrasos.
 
 # 2 - Análise de partes interessadas.
+Link planilha: https://1drv.ms/x/s!AhFOrlm790SDg79Xlt0DajYvhYGKhg?e=apGwtl
+![image](https://github.com/user-attachments/assets/d4e2df93-beb9-4b38-9772-be862ec76cda)
+
