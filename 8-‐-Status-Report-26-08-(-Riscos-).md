@@ -11,3 +11,38 @@
 ![image](https://github.com/user-attachments/assets/0ef62363-dfe9-4710-bd71-8376fe073325)
 
 ![image](https://github.com/user-attachments/assets/dfcfd2e3-d1f3-42db-b0b6-57432e126070)
+
+## 1.1. Conquistas 
+- Serviços de treinos, personal e de exercícios foram finalizadas.
+- Tópicos especiais parcialmente finalizados
+
+## 1.2. Problemas
+- Ainda há pendencias de entregáveis para serem entregues, que é a autenticação por jwt.
+
+## 1.3. Riscos
+- Entregáveis atrasados podem afetar o andamento do projeto.
+
+## 1.4. Principais mudanças e solicitações de mudança.
+- Não houve pedidos de solicitação de mudança.
+
+## 1.5. Próximos passos
+- Buscar entregar a parte de HTTPS dos tópicos especiais.
+- Terminar a autenticação por JWT.
+
+# 2 - Análise de riscos
+
+![image](https://github.com/user-attachments/assets/92a3f08a-6a74-4e58-93ae-80744bf34e9a)
+
+# 2.1 - Imprevistos durante o projeto
+### Alteração do cronograma
+- Devido a greve que aconteceu durante o período do projeto, houve a necessidade de alteração do cronograma de marcos que havia sido planejado anteriormente. 
+
+### Saída de um Membro da equipe
+- Devido a problemas pessoais, houve a evasão de um membro da equipe de psw.
+
+# 2.1.1 - Ausência ou atrasos de entregáveis
+### Atrasos
+- Devido a saída de um membro da equipe de psw, houve atrasos de entregáveis.
+
+# 2.2 - Ações de mitigação e contingência.
+
