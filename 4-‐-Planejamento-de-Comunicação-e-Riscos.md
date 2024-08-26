@@ -24,22 +24,20 @@ Escala | Probabilidade | Tempo | Custo | Qualidade
 
 ## 2.2 Análise qualitativa dos riscos
 
-Link da planinlha: https://cefetrjbr-my.sharepoint.com/:x:/g/personal/11978994729_cefet-rj_br/EenCxiIPUmxAgrVtAhasDYoB7-bmQ6prtKwrtifxKgP7BQ?e=I6gmXs
+Link da planinlha: https://1drv.ms/x/s!AhFOrlm790SDg79ZrvDkNQkpWcx3rA?e=7n2TCQ
 
-Categoria | Descrição | Probabilidade | Severidade | Estratégia para gerenciar os   riscos | Plano de ação
--- | -- | -- | -- | -- | --
-Técnico | Risco de cancelamento do projeto por evasão   de membros da equipe | 1 | 4 | Aceitar | •Não há o que fazer para mitigar, com o projeto completamente cancelado teríamos apenas que aceitar.
-Gestão | Falha de comunicação entre as   equipes | 3 | 5 | Mitigar | •Agendar reuniões semanais •Realizar comunicação, via teams
-Técnico | Falta de habilidades técnicas | 2 | 3 | Prevenir | •Assistir as aulas do professor  •Procurar cursos ou vídeos que ensinem a utilizar ferramentas
-Sistema | Falha na tentativa de resolução   de bugs | 4 | 5 | Mitigar | •Realizar testes semanais a cada nova funcionalidade incluída •Realizar testes internos antes do lançamento de novas versões •Inclusão de horas extras para correção de bugs
-Gestão | Risco Financeiro | 3 | 4 | Prevenir |• Revisão dos planejamentos feitos anteriormente pela gerência •Diminuição de custos
-Gestão | Risco de não aprovação do   sistema pelo cliente | 2 | 3 | Aceitar |•Aceitar e extender o prazo de   entrega
-Gestão | Atrasos ou ausências de   entregáveis | 3 | 4 | Mitigar | •Utilizar o orçamento reserva para pagar horas extras aos membros da equipe
-Externo | Imprevistos durante o projeto | 2 | 3 | Aceitar | •Remanejar as funções dos desenvolvedores
-Gestão | Falta de documentação do   processo | 2 | 1 | Prevenir | •Documentar através da wiki do repositório as atividades feitas •Todas as reuniões deverão ter ata
+Número | Categoria | Descrição | Probabilidade | Severidade | Estratégia para   gerenciar os riscos | Plano de ação
+-- | -- | -- | -- | -- | -- | --
+1 | Técnico | Risco de cancelamento do projeto por evasão   de membros da equipe | 1 | 4 | Aceitar | • Não   há o que fazer para mitigar, com o projeto completamente cancelado teríamos   apenas que aceitar.
+2 | Gestão | Falha   de comunicação entre as equipes | 3 | 5 | Mitigar | • Agendar   reuniões semanais Realizar comunicação, via teams
+3 | Técnico | Falta   de habilidades técnicas | 2 | 3 | Prevenir | • Assistir   os vídeos do professor  • Procurar cursos ou vídeos que ensinem a utilizar ferramentas
+4 | Sistema | Falha   na tentativa de resolução de bugs | 4 | 5 | Mitigar | • Realizar   testes semanais a cada nova funcionalidade incluída   • Realizar testes internos antes do lançamento de novas versões   • Inclusão de horas extras para correção de bugs
+5 | Gestão | Risco   Financeiro | 3 | 4 | Prevenir | •Revisão   dos planejamentos anteriores     • Diminuição de custos
+6 | Gestão | Risco   de não aprovação do sistema pelo cliente | 2 | 3 | Aceitar | • Aceitar   e extender o prazo de entrega
+7 | Gestão | Atrasos   ou ausências de entregáveis | 3 | 4 | Mitigar | • Estabelecer   um cronograma detalhado e realista    •Estabelecer um escopo bem definido
+8 | Externo | Imprevistos   durante o projeto | 2 | 3 | Aceitar | • Remanejar   as funções dos desenvolvedores • Estabelecer   comunicação constante
+9 | Gestão | Falta   de documentação do processo | 3 | 1 | Prevenir | • Documentar   através do docs as atividades feitas • Todas   as reuniões deverão ter ata
 
-
- 
 
 ## 2.3 Análise quantitativa dos riscos
 
