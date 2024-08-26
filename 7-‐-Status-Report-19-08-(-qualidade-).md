@@ -26,11 +26,13 @@ link da planilha: https://1drv.ms/x/s!AhFOrlm790SDg79RjCnUl_yZ4W8dZw?e=bzrFxj
 - Terminar a autenticação por JWT.
  
 # 2. Qualidade
-- Na Página Área Fit, precisa consertar o css do botão. 
-- Recurso de adicionar o exercício ainda não está funcionando da maneira correta.
-- Na página de treinos, ajeitar o css da página.
-- Recurso de excluir treino ainda não está funcionando.
-- Recurso de login como personal não está funcionando.
+- Na Página Área Fit, precisa consertar o css do botão de montar exercício, pois está se sobrepondo ao footer. 
+![image](https://github.com/user-attachments/assets/952f2f56-e606-4790-8489-eca11116a147)
+- Recurso de adicionar o exercício ainda não está funcionando da maneira correta, ao clicar no botão os exercícios não foram adicionados, só foram adicionados somente após fechar o formulário de exercícios.
+- Na página de Área Fit, precisa ajeitar o css dos cards de treinos.
+![image](https://github.com/user-attachments/assets/30c4aed9-70b3-4da5-af0b-f198c4d1457b)
+- Recurso de excluir treino ainda não está funcionando, ao clicar no botão de excluir treino, o toast de notificação mostra a mensagem de que o treino foi excluido, porém o card continua aparecendo na página.
+- Recurso de login como personal não está funcionando, ao clicar no botão de login, aparentemente não há integração finalizada, mas aparece a notificação do toast indicando que o login não foi feito.
 
 
 
