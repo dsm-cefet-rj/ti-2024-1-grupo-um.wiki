@@ -32,6 +32,7 @@ link da planilha: https://1drv.ms/x/s!AhFOrlm790SDg79RjCnUl_yZ4W8dZw?e=bzrFxj
 - Na página de Área Fit, precisa ajeitar o css dos cards de treinos.
 ![image](https://github.com/user-attachments/assets/30c4aed9-70b3-4da5-af0b-f198c4d1457b)
 - Recurso de excluir treino ainda não está funcionando, ao clicar no botão de excluir treino, o toast de notificação mostra a mensagem de que o treino foi excluido, porém o card continua aparecendo na página.
+![image](https://github.com/user-attachments/assets/8cb6599c-8a8e-40b7-b50d-07972d1c599a)
 - Recurso de login como personal não está funcionando, ao clicar no botão de login, aparentemente não há integração finalizada, mas aparece a notificação do toast indicando que o login não foi feito.
 
 
