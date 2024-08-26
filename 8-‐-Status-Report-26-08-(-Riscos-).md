@@ -41,8 +41,20 @@
 - Devido a problemas pessoais, houve a evasão de um membro da equipe de psw.
 
 # 2.1.1 - Ausência ou atrasos de entregáveis
-### Atrasos
+### Atrasos de entregáveis
 - Devido a saída de um membro da equipe de psw, houve atrasos de entregáveis.
 
 # 2.2 - Ações de mitigação e contingência.
+### Alteração do cronograma
+- Mitigar: Marcar reuniões para dialogar sobre uma possível alteração do cronograma.
+- Contingenciar : Realizar adaptações necessárias das funções dos membros e das tarefas a serem realizadas.
 
+### Saída de um Membro da equipe
+- Mitigar: Marcar reunião com o membro, buscando entender sobre o caso em específico e tentar convencer o membro a permanecer no projeto.
+- Contingenciar: Realizar o remanejamento das funções dos membros para suprir a evasão.
+
+### Atrasos de entregáveis
+- Mitigar: Marcar reuniões diárias para realizar um acompanhamento mais preciso do projeto.
+- Contingenciar: Utilizar o orçamento de contingencia para remunerar as horas extras, a fim de resolver os atrasos.
+
+# 2 - Análise de partes interessadas.
