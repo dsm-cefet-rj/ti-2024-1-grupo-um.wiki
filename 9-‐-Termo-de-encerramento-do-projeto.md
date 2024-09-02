@@ -1,9 +1,9 @@
-# Termo de encerramento do Projeto
+# 1. Termo de encerramento do Projeto
 
-## Propósito
+## 1.1. Propósito
 O Relatório de Conclusão do Projeto é um documento de avaliação essencial para patrocinadores, executivos e gerentes a fim de avaliar o sucesso do projeto, identificar as melhores estratégias e abordagens para projetos futuros. Para além do que foi mencionado, este documento tem um papel importante na resolução de todas as questões remanescentes e encerrar formalmente o projeto. 
 
-## Objetivos
+## 1.2. Objetivos
 O objetivo principal do Relatório de conclusão de projeto é multifacetado e serve como um documento fundamental para encerrar um projeto de forma organizada e eficiente, utilizando metas, destas metas podemos destacar:
 
 - Liberação de Recursos: Garantir a liberação adequada de todos os recursos (financeiros, materiais e humanos) utilizados no projeto.
@@ -14,4 +14,23 @@ O objetivo principal do Relatório de conclusão de projeto é multifacetado e s
 
 Ao concluir essas metas, o relatório não apenas encerra um projeto, mas também serve como um aprendizado valioso para futuros projetos, garantindo a melhoria contínua dos processos.
 
-## Métricas do projeto
+## 1.3. Métricas do projeto
+Esta seção é dedicada à observar e avaliar o cumprimento dos requisitos iniciais estabelecidos no Termo de Abertura do Projeto, com o objetivo de assegurar que todas as condições para o encerramento bem-sucedido do projeto foram atendidas
+
+O Termo de Abertura, por meio da seção de  [critério de aceitação](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-um/wiki/1-%E2%80%90-Termo-de-Abertura-e-Business-Case-Simplificado), estabelece um conjunto de requisitos que devem ser atendidos para que o projeto seja considerado bem-sucedido e receba a aprovação formal. Esses critérios servem como uma referência para avaliar o progresso do projeto e garantir que as entregas finais estejam de acordo com as expectativas.
+
+> ## O projeto será considerado bem-sucedido se conseguir atender aos objetivos:
+>
+> - O projeto deve ser implementado dentro dos limites de prazo e orçamento estipulados.
+> - Ter uma taxa de conversão de 40-60% de usuários registrados para usuários ativos.
+> - Entrega de todos os principais marcos e entregáveis.
+
+Dentre os 3 critérios listados, é possível determinar que há 2 concluídos, que seriam o 1° e o 3° critério. Já o 2° critério não como ter certeza, mas baseando-se na utilidade da plataforma e da interface montada, é capaz de prever que, possivelmente, este critério seria concluído com êxito. Em seu estado atual, o software é capaz de realizar tudo aquilo que lhe foi planejado a fazer:
+-
+-
+-
+-
+-
+-
+-
+
