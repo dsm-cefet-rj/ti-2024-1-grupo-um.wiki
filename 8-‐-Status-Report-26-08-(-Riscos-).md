@@ -38,31 +38,24 @@ link planilha: https://1drv.ms/x/s!AhFOrlm790SDg79ZrvDkNQkpWcx3rA?e=7n2TCQ
 
 ![image](https://github.com/user-attachments/assets/7d4eb3bd-a318-44ae-849b-1b87a093023f)
 
-## 2.1. Riscos que Ocorreram
-### 2.1.1.  N° 7
-####  Atrasos de entregáveis
+## 2.2. Riscos que Ocorreram
+### 2.2.1.  N° 7 ( Atrasos de entregáveis )
 - Devido a saída de um membro da equipe de psw, houve atrasos de entregáveis.
+#### Como foi Resolvido?
+- Ação de Mitigação: Manteve-se um cronograma realista e um escopo bem definido.
 
-### 2.1.2.  N° 8
-#### Alteração do cronograma
+### 2.2.2.  N° 8 ( Alteração do cronograma )
 - Devido a greve que aconteceu durante o período do projeto, houve a necessidade de alteração do cronograma de marcos que havia sido planejado anteriormente. 
 
-#### Saída de um Membro da equipe
+#### Como foi Resolvido?
+- Ação de Mitigação: Marcou-se reuniões para dialogar sobre uma possível alteração do cronograma.
+- Ação de Contingenciamento : Realizou-se adaptações necessárias das funções dos membros e das tarefas a serem realizadas.
+
+### 2.2.2.1. N° 8 ( Saída de um Membro da equipe )
 - Devido a problemas pessoais, houve a evasão de um membro da equipe de psw.
 
-
-# 2.2. Ações de mitigação e contingência.
-## 2.2.1. Alteração do cronograma
-- Mitigar: Marcar reuniões para dialogar sobre uma possível alteração do cronograma.
-- Contingenciar : Realizar adaptações necessárias das funções dos membros e das tarefas a serem realizadas.
-
-## 2.2.2. Saída de um Membro da equipe
-- Mitigar: Marcar reunião com o membro, buscando entender sobre o caso em específico e tentar convencer o membro a permanecer no projeto.
-- Contingenciar: Realizar o remanejamento das funções dos membros para suprir a evasão.
-
-## 2.2.3. Atrasos de entregáveis
-- Mitigar: Manter um cronograma realista e um escopo bem definido.
-- Contingenciar: Utilizar o orçamento de contingencia para remunerar as horas extras, a fim de resolver os atrasos.
+#### Como foi Resolvido?
+ - Ação de Contingenciamento: Realizou-se o remanejamento das funções dos membros para suprir a evasão.
 
 # 3. Análise de partes interessadas.
 Link planilha: https://1drv.ms/x/s!AhFOrlm790SDg79Xlt0DajYvhYGKhg?e=apGwtl
