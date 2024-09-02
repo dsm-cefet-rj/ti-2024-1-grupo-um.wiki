@@ -41,3 +41,6 @@ link da planilha: https://1drv.ms/x/s!AhFOrlm790SDg79RjCnUl_yZ4W8dZw?e=bzrFxj
 - link para a planilha:https://1drv.ms/x/s!AhFOrlm790SDg79KvGI1XXNIQwzHGQ?e=EK8VAJ
 
 ![image](https://github.com/user-attachments/assets/1b094393-19b8-4953-af54-f4cb7ef01c73)
+
+
+###### nota 10
