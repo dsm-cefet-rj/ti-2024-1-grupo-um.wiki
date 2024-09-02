@@ -92,6 +92,11 @@ Qualidade|[ ] Excedeu às expectativas [ x ] Atendeu às expectativas [ ] Não a
 Comunicação| [ x ] Frequência foi boa [ x ] Tipo de comunicação foi bom [ x ] O conteúdo foi útil
 Geral| [ ] Excedeu às expectativas [ x ] Atendeu às expectativas [ ] Não atendeu às expectativas
 
+## 1.8. Gestão de comunicação 
+Uma retrospectiva sobre as comunicações realizadas ao longo do projeto revela uma avaliação positiva, com uma boa comunicação inter-equipes realizada semanalmente via WhatsApp e Discord, como uma comunicação rotineira para agendamentos de reuniões, atualizações menores, onde sempre houve troca de informação entre as equipes para detalhar a atual estado do projeto. Além das reuniões semanais para atualização dos marcos do projeto, entregas de código e documentações, via Teams. Tais ações mencionadas estavam sempre baseadas pelo Plano de Comunicações desenvolvido no início do projeto.
+
+## 1.9. Gestão dos riscos
+
 # 2. Lições e aprendizados
 ### [Planilha de lições e aprendizados](https://docs.google.com/spreadsheets/d/1UisP0h3jwlE7LI0eiILvmOmFU3scTntH17uE1LbBJ68/edit?usp=sharing)
 ![image](https://github.com/user-attachments/assets/e529373a-f51d-4adb-aa49-a5c71b2c6926)
