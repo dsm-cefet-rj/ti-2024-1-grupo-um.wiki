@@ -50,3 +50,19 @@ Dentre os 3 critérios listados, é possível determinar que há 2 concluídos, 
 - Realizar login
 
 Em resumo, o saldo da conclusão do projeto é positivo; por conseguinte, torna-se evidente que houve o cumprimento dos requisitos iniciais do projeto demonstra um alto grau de sucesso. Esta análise crítica é vital para entender  a funcionalidade do software, que abrange desde o cadastro de usuários e personal trainers até a gestão de treinos e pagamentos, demonstra um alinhamento completo com os requisitos estabelecidos no Termo de Abertura.
+
+## 1.4. Desempenho do Orçamento
+A estimativa de custos, elaborada com base em uma análise detalhada das atividades e recursos necessários, mostrou-se conservadora, fazendo com que a execução do projeto resulta-se em uma economia considerável, uma vez que os custos reais ficaram abaixo do valor originalmente orçado. Entretanto, mesmo que o orçamento utilizado tenha ficado abaixo, em alguns marcos necessitou-se de recursos extras devido a dificuldade da tarefa.
+
+### [Planilha do Desempenho do Orçamento](https://1drv.ms/x/s!AhFOrlm790SDg79lMSNA2RmbXLBiBQ?e=WT4Pqd)
+
+![image](https://github.com/user-attachments/assets/c9a0f221-5f1d-4070-b44b-231392713e76)
+![image](https://github.com/user-attachments/assets/b22047ce-b64e-4333-a8a9-91cd64390fce)
+![image](https://github.com/user-attachments/assets/4f709600-372c-4371-91d8-6b98c983dea8)
+![image](https://github.com/user-attachments/assets/e17c1c1f-1b71-4f0d-876c-15d949959a8c)
+![image](https://github.com/user-attachments/assets/66c21607-413f-4ebb-8c74-d461378bbe23)
+
+## 1.5. Desempenho do Cronograma
+
+
+
