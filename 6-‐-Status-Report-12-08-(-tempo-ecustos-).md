@@ -30,3 +30,6 @@ link da planilha: https://onedrive.live.com/edit?id=8344F7BB59AE4E11!57271&resid
 
 ## 1.5 Próximos Passos
 - Entregar as tarefas atrasadas e iniciar os proximas tarefas para que sejam entregues a tempo
+
+
+###### nota 9
