@@ -84,6 +84,6 @@ Comunicação| [ x ] Frequência foi boa [ x ] Tipo de comunicação foi bom [ x
 Geral| [ ] Excedeu às expectativas [ x ] Atendeu às expectativas [ ] Não atendeu às expectativas
 
 # 2. Lições e aprendizados
-
+### [Planilha de lições e aprendizados](https://docs.google.com/spreadsheets/d/1UisP0h3jwlE7LI0eiILvmOmFU3scTntH17uE1LbBJ68/edit?usp=sharing)
 ![image](https://github.com/user-attachments/assets/e529373a-f51d-4adb-aa49-a5c71b2c6926)
 ![image](https://github.com/user-attachments/assets/e5320d63-e2b5-4ae0-b22e-c0a23fce7338)
