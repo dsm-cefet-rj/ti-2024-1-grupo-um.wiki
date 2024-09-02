@@ -93,9 +93,24 @@ Comunicação| [ x ] Frequência foi boa [ x ] Tipo de comunicação foi bom [ x
 Geral| [ ] Excedeu às expectativas [ x ] Atendeu às expectativas [ ] Não atendeu às expectativas
 
 ## 1.8. Gestão de comunicação 
-Uma retrospectiva sobre as comunicações realizadas ao longo do projeto revela uma avaliação positiva, com uma boa comunicação inter-equipes realizada semanalmente via WhatsApp e Discord, como uma comunicação rotineira para agendamentos de reuniões, atualizações menores, onde sempre houve troca de informação entre as equipes para detalhar a atual estado do projeto. Além das reuniões semanais para atualização dos marcos do projeto, entregas de código e documentações, via Teams. Tais ações mencionadas estavam sempre baseadas pelo Plano de Comunicações desenvolvido no início do projeto.
+Uma retrospectiva sobre as comunicações realizadas ao longo do projeto revela uma avaliação positiva, com uma boa comunicação inter-equipes realizada semanalmente via WhatsApp e Discord, como uma comunicação rotineira para agendamentos de reuniões, atualizações menores, onde sempre houve troca de informação entre as equipes para detalhar o atual estado do projeto. Além das reuniões semanais para atualização dos marcos do projeto, entregas de código e documentações, via Teams. Tais ações mencionadas estavam sempre baseadas pelo Plano de Comunicações desenvolvido no início do projeto.
 
 ## 1.9. Gestão dos riscos
+
+##  [Planilha de planejamento de riscos](https://1drv.ms/x/s!AhFOrlm790SDg79ZrvDkNQkpWcx3rA?e=7n2TCQ)
+
+Categoria| risco | Ocorreu? | Foi resolvido? | Análise
+-- | -- | -- | -- | -- |
+Técnico| Risco de cancelamento do projeto por evasão de membros da equipe | Não | N/D | Houve a evasão de um membro durante o processo do back-end, entretanto as equipes de gerência e psw rapidamente se organizaram para superar essa defasagem.
+Gestão| Falha de comunicação entre as equipes | Não | N/D| Não houve qualquer falha de comunicação entre as equipes. Todo e qualquer contato realizado entre ambas era prontamente respondido, o que auxiliou para que o projeto seguisse o cronograma planejado.
+Técnico| Falta de habilidades técnicas | Não | N/D| Toda e qualquer ferramenta de uso didático foi utilizado para contornar qualquer falta de habilidade técnica, seja de um membro de psw ou membro de gerencia. Logo, não houve riscos ao projeto quanto a falta de habilidades técnicas.
+Sistema | Falha na tentativa de resolução de bugs | Não | N/D| Toda falha ou bug encontrado pela equipe de gerencia durante o projeto era prontamente reportado a equipe de psw, que buscavam solucionar essas pendências. Assim como, todos os bugs que a equipe de psw encontrava eram reportados a equipe de gerencia.
+Gestão | Risco Financeiro | Não | N/D| Por mais que houve 3 marcos que obtiveram mais recursos financeiros do que lhes foram alocados, o projeto todo teve um custo muito inferior ao que foi estipulado.
+Gestão | Risco de não aprovação do sistema pelo cliente | Não | N/D | Num contexto geral, o projeto sempre foi caminhando de acordo com o cronograma estipulado e de acordo com as diretrizes de qualidades implementadas no inicio do projeto. 
+Gestão | Atrasos ou ausências de entregáveis| Sim | Sim | Com a evasão de um dos membros de psw, houve por necessidade reestruturar as funções e entidades que pertenciam a ele. Para isto, foram reorganizado as tarefas e subdivididas com os membros remanescentes. Mesmo com esta reorganização alguns entregáveis sofreram com atrasos, mas por competência da equipe de psw estes atrasos não implicaram significativamente na entrega do projeto.
+Externo | Imprevistos durante o projeto| Sim | Sim | Houve que haver mudanças de cronogramas e de escopo do projeto, pois houve uma greve durante o andamento do projeto, que acometeu o cronograma inicial, que foi feito no inicio do projeto. Para além disso, era inesperada a saída de um dos membros de psw, após isso buscou-se rapidamente organizar as tarefas para cumprir com os prazos.
+Gestão | Falta de documentação do processo | Não | N/D| Não houve riscos no tocante a documentação, pois toda e qualquer atividade de gerencia foi documentada em planilha, reunião gravada e com ATA e através da wiki do gitHub.
+
 
 # 2. Lições e aprendizados
 ### [Planilha de lições e aprendizados](https://docs.google.com/spreadsheets/d/1UisP0h3jwlE7LI0eiILvmOmFU3scTntH17uE1LbBJ68/edit?usp=sharing)
