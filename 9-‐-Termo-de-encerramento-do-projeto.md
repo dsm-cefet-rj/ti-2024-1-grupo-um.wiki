@@ -5,7 +5,7 @@
 Nome do Projeto: | Cefit
 --- | -----
 Tamanho do Projeto: | 140 dias ( Inicio: 27/02/2024 ; Fim: 03/09/2024 ) 
-Equipe Gerencia: |  Felipe Nogueira / Flavio Alécio / Vinícius Saidy 
+Equipe Gerencia: |  Felipe Nogueira / Flavio Alecio / Vinícius Saidy 
 Equipe Psw: |Ana Carolina Sá / Caio Santos / Luiz Henrique 
 Data da submissão: | 03/09/2024
 
