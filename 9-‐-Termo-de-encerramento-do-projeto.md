@@ -117,4 +117,4 @@ Gestão | Falta de documentação do processo | Não | N/D| Não houve riscos no
 ![image](https://github.com/user-attachments/assets/e529373a-f51d-4adb-aa49-a5c71b2c6926)
 ![image](https://github.com/user-attachments/assets/e5320d63-e2b5-4ae0-b22e-c0a23fce7338)
 
-###### nota 90
+###### nota 9
