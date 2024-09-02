@@ -68,3 +68,6 @@ Link planilha: https://1drv.ms/x/s!AhFOrlm790SDg79Xlt0DajYvhYGKhg?e=apGwtl
 
 ### 3° Diferença
 - O desenvolvedor, Vinicius Pessanha, por problemas pessoais, necessitou sair do projeto.
+
+
+###### nota 9,5
