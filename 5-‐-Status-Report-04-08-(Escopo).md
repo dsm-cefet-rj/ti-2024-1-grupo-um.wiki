@@ -37,3 +37,6 @@ link da planilha: https://1drv.ms/x/s!AhFOrlm790SDg78zTs58Es0LC0rwBw?e=Lb5kAG
 
 ## 2.5 Próximos passos
 - Como o projeto está caminhando, de certa maneira adiantada, os próximos passos são terminar os entregáveis em andamento que foram citados acima.
+
+
+###### nota 10
