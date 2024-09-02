@@ -62,7 +62,7 @@ disposição, que ajudarão a dar todo o suporte necessário para os usuários a
 
 ## 7. Recursos financeiros pré-aprovados
 
--	Montante aprovado: R$25.722 é o montante estipulado para a produção do projeto CEFIT. Os recursos financeiros aprovados para o projeto CEFIT têm validade ate 31 de julho de 2024. Qualquer saldo remanescente após essa data será revertido para o orçamento geral da instituição CEFET.
+-	Montante aprovado: R$25.086 é o montante estipulado para a produção do projeto CEFIT. Os recursos financeiros aprovados para o projeto CEFIT têm validade ate 31 de julho de 2024. Qualquer saldo remanescente após essa data será revertido para o orçamento geral da instituição CEFET.
 -	Fonte de Financiamento: Os recursos financeiros serão provenientes do orçamento da instituição CEFET.
 -	Restrições de Despesas: As despesas relacionadas ao projeto devem estar alinhadas com o orçamento pré-aprovado.
 -	Responsabilidade de Gerenciamento Financeiro: O gerente de Projetos, da Equipe de Gerencia, será responsável por monitorar e controlar o orçamento do projeto.
