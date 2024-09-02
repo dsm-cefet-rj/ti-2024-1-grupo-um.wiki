@@ -19,18 +19,34 @@ Esta seção é dedicada à observar e avaliar o cumprimento dos requisitos inic
 
 O Termo de Abertura, por meio da seção de  [critério de aceitação](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-um/wiki/1-%E2%80%90-Termo-de-Abertura-e-Business-Case-Simplificado), estabelece um conjunto de requisitos que devem ser atendidos para que o projeto seja considerado bem-sucedido e receba a aprovação formal. Esses critérios servem como uma referência para avaliar o progresso do projeto e garantir que as entregas finais estejam de acordo com as expectativas.
 
+
 > ## O projeto será considerado bem-sucedido se conseguir atender aos objetivos:
 >
 > - O projeto deve ser implementado dentro dos limites de prazo e orçamento estipulados.
 > - Ter uma taxa de conversão de 40-60% de usuários registrados para usuários ativos.
 > - Entrega de todos os principais marcos e entregáveis.
+>
 
-Dentre os 3 critérios listados, é possível determinar que há 2 concluídos, que seriam o 1° e o 3° critério. Já o 2° critério não como ter certeza, mas baseando-se na utilidade da plataforma e da interface montada, é capaz de prever que, possivelmente, este critério seria concluído com êxito. Em seu estado atual, o software é capaz de realizar tudo aquilo que lhe foi planejado a fazer:
--
--
--
--
--
--
--
+Dentre os 3 critérios listados, é possível determinar que há 2 concluídos, que seriam o 1° e o 3° critério. Já o 2° critério , baseando-se na utilidade da plataforma e da interface montada, é capaz de estipular que, possivelmente, este critério seria concluído com êxito. Em seu estado atual, o software é capaz de realizar tudo aquilo que lhe foi planejado a fazer:
+- Cadastrar usuário
+- Visualizar perfil de usuário
+- Deletar perfil de usuário
+- Atualizar perfil de usuário
+- Cadastrar personal
+- Visualizar perfil de personal
+- Deletar perfil de personal
+- Atualizar perfil de personal
+- Cadastrar anamnese
+- Visualizar anamnese
+- Atualizar anamnese
+- Criar treino
+- Visualizar treino
+- Deletar treino
+- Atualizar treino
+- Visualizar personais
+- Solicitar consultoria com personal
+- Realizar pagamento de consultoria
+- Visualizar alunos
+- Realizar login
 
+Em resumo, o saldo da conclusão do projeto é positivo; por conseguinte, torna-se evidente que houve o cumprimento dos requisitos iniciais do projeto demonstra um alto grau de sucesso. Esta análise crítica é vital para entender  a funcionalidade do software, que abrange desde o cadastro de usuários e personal trainers até a gestão de treinos e pagamentos, demonstra um alinhamento completo com os requisitos estabelecidos no Termo de Abertura.
