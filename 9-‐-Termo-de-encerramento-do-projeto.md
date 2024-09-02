@@ -76,10 +76,10 @@ Durante o projeto, houve algumas vezes falha na entrega de entregáveis do crono
 
  Categoria |  Avaliação
 -- | --
-Orçamento | [ ] No orçamento [ ] Acima do orçamento  [*] Abaixo do orçamento
-Cronograma | [*] No prazo  [ ] Atrasado  [ ] Adiantado
-Escopo | [*] O escopo atendeu às necessidades [ ] O escopo não atendeu às necessidades
-Qualidade|[ ] Excedeu às expectativas [*] Atendeu às expectativas [ ] Não atendeu às expectativas
-Comunicação| [*] Frequência foi boa [*] Tipo de comunicação foi bom [*] O conteúdo foi útil
-Geral| [ ] Excedeu às expectativas [*] Atendeu às expectativas [] Não atendeu às expectativas
+Orçamento | [ ] No orçamento [ ] Acima do orçamento  [ x ] Abaixo do orçamento
+Cronograma | [ x ] No prazo  [ ] Atrasado  [ ] Adiantado
+Escopo | [ x ] O escopo atendeu às necessidades [ ] O escopo não atendeu às necessidades
+Qualidade|[ ] Excedeu às expectativas [ x ] Atendeu às expectativas [ ] Não atendeu às expectativas
+Comunicação| [ x ] Frequência foi boa [ x ] Tipo de comunicação foi bom [ x ] O conteúdo foi útil
+Geral| [ ] Excedeu às expectativas [ x ] Atendeu às expectativas [ ] Não atendeu às expectativas
 
