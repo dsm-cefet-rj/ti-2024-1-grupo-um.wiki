@@ -1,4 +1,4 @@
-# 1. Termo de encerramento do Projeto
+# 1. Relatório de encerramento do Projeto
 
 ## 1.1. Propósito
 O Relatório de Conclusão do Projeto é um documento de avaliação essencial para patrocinadores, executivos e gerentes a fim de avaliar o sucesso do projeto, identificar as melhores estratégias e abordagens para projetos futuros. Para além do que foi mencionado, este documento tem um papel importante na resolução de todas as questões remanescentes e encerrar formalmente o projeto. 
@@ -72,5 +72,14 @@ Durante o projeto, houve algumas vezes falha na entrega de entregáveis do crono
 ![image](https://github.com/user-attachments/assets/240c103c-1e12-49fb-b8be-576bde0f6a93)
 ![image](https://github.com/user-attachments/assets/31ce2154-09f3-4a8a-9c4a-9bfcf2c9a026)
 
+## 1.6. Satisfação do Cliente
 
+ Categoria |  Avaliação
+-- | --
+Orçamento | [ ] No orçamento [ ] Acima do orçamento  [*] Abaixo do orçamento
+Cronogram | [*] No prazo  [ ] Atrasado  [ ] Adiantado
+Escopo | [*] O escopo atendeu às necessidades [ ] O escopo não atendeu às necessidades
+Qualidade|[ ] Excedeu às expectativas [*] Atendeu às expectativas [ ] Não atendeu às expectativas
+Comunicação| [*] Frequência foi boa [*] Tipo de comunicação foi bom [*] O conteúdo foi útil
+Geral| [ ] Excedeu às expectativas [*] Atendeu às expectativas [] Não atendeu às expectativas
 
