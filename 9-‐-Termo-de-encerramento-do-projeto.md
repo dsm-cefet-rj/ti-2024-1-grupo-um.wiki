@@ -63,6 +63,14 @@ A estimativa de custos, elaborada com base em uma análise detalhada das ativida
 ![image](https://github.com/user-attachments/assets/66c21607-413f-4ebb-8c74-d461378bbe23)
 
 ## 1.5. Desempenho do Cronograma
+Durante o projeto, houve algumas vezes falha na entrega de entregáveis do cronograma. Isso se deveu, principalmente, a dificuldades e imprevistos na implementação de alguns recursos, na fase de backend, além da evasão de um membro da equipe. Entretanto, os desenvolvedores trabalharam juntos para solucionar as problemáticas pendentes, apoiados pelos ajustes de cronograma realizados pela equipe de Gerência, foram capazes de recuperar o atraso.
+
+### [Planilha de desempenho de Cronograma](https://1drv.ms/x/s!AhFOrlm790SDg79nyS0M-Tm0XqmpPw?e=a9uqMq)
+![image](https://github.com/user-attachments/assets/314d07a6-831a-4760-a1be-8cce852e6349)
+![image](https://github.com/user-attachments/assets/9fe6fff6-aa4c-4c96-af4f-f9e0f0bc97a7)
+![image](https://github.com/user-attachments/assets/0dea399f-fabd-40cb-9374-c88bc3e1b8b9)
+![image](https://github.com/user-attachments/assets/240c103c-1e12-49fb-b8be-576bde0f6a93)
+![image](https://github.com/user-attachments/assets/31ce2154-09f3-4a8a-9c4a-9bfcf2c9a026)
 
 
 
