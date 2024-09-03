@@ -33,4 +33,4 @@ Link: https://www.canva.com/design/DAGAddru3U4/HTQtmV8gtTjrxP9KgX13Ew/edit
 ![image](https://github.com/user-attachments/assets/a756986f-5fc5-4e33-b48a-6b02637f3a5f)
 
 
-
+###### nota 10
