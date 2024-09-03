@@ -47,6 +47,6 @@ Link da planilha: https://docs.google.com/spreadsheets/d/1455BVVCkdBhUIvKJeG46x1
 
 
 
-####### nota 9,5
+###### nota 9
 
 
