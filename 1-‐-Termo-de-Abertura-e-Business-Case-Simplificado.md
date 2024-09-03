@@ -106,4 +106,4 @@ Link da planilha: https://1drv.ms/x/s!AmA5u69mPhYYlfMi9mdMT457_hnCew
 ![image](https://github.com/dsm-cefet-rj/ti-2024-1-grupo-um/assets/134006034/bbe635ea-4ea7-4a31-ab18-c5ee0a164b98)
 
 
-
+###### nota 10
