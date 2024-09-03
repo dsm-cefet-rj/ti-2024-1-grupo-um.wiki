@@ -161,3 +161,5 @@ O principal objetivo de qualidade é assegurar que o projeto CEFIT seja concluí
 ## Critérios de Aceitação
 - O produto final deve atender a todos os requisitos estabelecidos no escopo do projeto.
 - Todas as funcionalidades principais devem estar operacionais e livres de defeitos.
+
+###### nota 9,5
