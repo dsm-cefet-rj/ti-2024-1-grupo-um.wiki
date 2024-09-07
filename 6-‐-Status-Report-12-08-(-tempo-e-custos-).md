@@ -1,6 +1,6 @@
 # 1. Status Report (Custos)
 
-link da planilha: https://onedrive.live.com/edit?id=8344F7BB59AE4E11!57271&resid=8344F7BB59AE4E11!57271&ithint=file%2cxlsx&authkey=!AHp9D74kXqxVTOk&wdo=2&cid=8344f7bb59ae4e11
+link da planilha: https://1drv.ms/x/s!AhFOrlm790SDg79pMaxw9fse_J4-4A?e=UzvYhP
 
 ![image](https://github.com/user-attachments/assets/34b9a3e3-6097-449d-a77e-b896c48382cd)
 
