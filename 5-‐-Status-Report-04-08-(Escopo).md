@@ -9,7 +9,7 @@
 |Impacto se a mudança não for efetuada| Possivelmente haverá uma baixa precisão nos reports que envolvam o monitoramento e o controle do escopo do projeto.|
 
 #  2. Status Report Escopo
-link da planilha: https://1drv.ms/x/s!AhFOrlm790SDg78zTs58Es0LC0rwBw?e=Lb5kAG
+link da planilha: https://1drv.ms/x/s!AhFOrlm790SDg78zbAvAaUeJ39kwDQ?e=nwqpyq
 
 ![image](https://github.com/user-attachments/assets/0e25221b-f1bc-484d-8523-ac3b5e46a4c6)
 ![image](https://github.com/user-attachments/assets/f1d8b79c-d58b-493e-8d9d-a28a954e93c3)
